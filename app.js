@@ -291,8 +291,7 @@
         });
 
         function empty(what) {
-          return '<div class="empty-state"><b>No ' + what + ' yet.</b>This section is still being written. Want to help? Message ' +
-            esc(meta.maintainer || "the team") + '.</div>';
+          return '<div class="empty-state"><b>No ' + what + ' yet.</b>This section is still being written. Want to help? Message Neel or Aarjav.</div>';
         }
         function showTab(name) {
           var body = $("#tab-body");

@@ -92,7 +92,7 @@ IBV.add({
               ]
             },
             {
-              q: "How far did the runner travel?",
+              q: "A runner moves at +4 m/s for 3 s, then −2 m/s for 2 s. Find the total distance travelled.",
               a: "Add the magnitudes of the two displacements. 12 + 4 = 16 m."
             }
           ],
@@ -119,7 +119,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the average resultant force over 0.040 s.",
+              q: "A 0.20 kg ball rebounds from +5 to −3 m/s in 0.040 s. Calculate the average resultant force.",
               a: "Divide impulse by time. −1.6/0.040 = −40 N, opposite to the initial motion."
             }
           ],
@@ -146,7 +146,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the efficiency if input power is 210 W.",
+              q: "A motor draws 210 W while lifting 20 kg through 3.0 m in 4.0 s. Calculate its efficiency using g = 9.81 m/s².",
               a: "147.15/210 ≈ 0.70, or 70%."
             }
           ],
@@ -174,7 +174,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find angular acceleration if I = 0.60 kg m² and no other torque acts.",
+              q: "A 12 N force acts perpendicularly 0.25 m from a pivot. Find the angular acceleration for I = 0.60 kg m² if no other torque acts.",
               a: "α = 3.0/0.60 = 5.0 rad/s²."
             }
           ],
@@ -202,7 +202,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What length does the lab measure for a 100 m spacecraft parallel to its motion at that speed?",
+              q: "A spacecraft of proper length 100 m moves lengthwise at 0.60c relative to a lab. What length does the lab measure?",
               a: "The rest length contracts to 100/1.25 = 80 m."
             }
           ],
@@ -234,7 +234,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "How long would a 700 W heater take with no losses?",
+              q: "How long does a 700 W heater take to warm 0.50 kg of water by 10 K without losses? Use c = 4200 J/(kg K).",
               a: "t = Q/P = 21,000/700 = 30 s."
             }
           ],
@@ -261,7 +261,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What changes if albedo falls to 0.25 at the same incoming intensity?",
+              q: "Mean incident radiation is 340 W/m². Calculate how much absorbed power per unit area changes when albedo falls from 0.30 to 0.25.",
               a: "Absorption rises to 255 W/m², an increase of 17 W/m²."
             }
           ],
@@ -288,7 +288,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "At constant temperature, what happens if the original gas volume doubles instead?",
+              q: "A fixed amount of ideal gas starts at 100 kPa. Find its pressure after the volume doubles at constant temperature.",
               a: "Pressure halves to 50 kPa because PV stays constant."
             }
           ],
@@ -343,7 +343,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find total power and energy transferred in 10 s.",
+              q: "A 12 V supply powers 6 Ω and 3 Ω resistors in parallel. Find total power and energy transferred in 10 s.",
               a: "P = 12 × 6 = 72 W. Energy = 72 × 10 = 720 J."
             }
           ],
@@ -375,7 +375,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the period.",
+              q: "An oscillator has angular frequency 4.0 rad/s. Calculate its period.",
               a: "T = 2π/ω = 2π/4 ≈ 1.57 s."
             }
           ],
@@ -402,7 +402,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "The speed changes to 510 m/s across a stationary boundary. Find the new wavelength.",
+              q: "A 680 Hz wave crosses a stationary boundary into a medium where it travels at 510 m/s. Find its new wavelength.",
               a: "Frequency stays at 680 Hz, so λ = 510/680 = 0.75 m."
             }
           ],
@@ -429,7 +429,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What if the path difference increases to 1.20 m?",
+              q: "Two coherent sources emit in phase at wavelength 0.60 m. What interference occurs at a path difference of 1.20 m?",
               a: "1.20/0.60 = 2 wavelengths. The waves arrive in phase and reinforce."
             }
           ],
@@ -456,7 +456,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the frequency and wavelength of its third harmonic.",
+              q: "A string fixed at both ends is 0.80 m long. Waves travel at 160 m/s. Find the frequency and wavelength of the third harmonic.",
               a: "Three half-wavelengths fit the string. λ = 1.60/3 ≈ 0.533 m and f = 300 Hz."
             }
           ],
@@ -483,7 +483,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the observed frequency as the source recedes at 20 m/s.",
+              q: "A 500 Hz source moves directly away from a stationary observer at 20 m/s. Sound travels at 340 m/s. Find the observed frequency.",
               a: "500 × 340/(340 + 20) ≈ 472 Hz."
             }
           ],
@@ -515,7 +515,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What force acts on a 60 kg satellite there?",
+              q: "Find the force on a 60 kg satellite at twice Earth’s radius from its centre. Take surface gravity as 9.8 N/kg.",
               a: "F = mg = 60 × 2.45 = 147 N towards Earth."
             }
           ],
@@ -542,7 +542,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the force on a charge of −2.0 μC.",
+              q: "Find the force on a −2.0 μC charge between parallel plates 0.030 m apart with a 120 V potential difference. State its direction relative to the field.",
               a: "F = qE = −0.0080 N along the chosen field axis, so the force opposes the field."
             }
           ],
@@ -569,7 +569,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What changes if only the charge sign reverses?",
+              q: "A particle enters a uniform magnetic field perpendicularly. What happens to its circular path and speed if only its charge sign reverses?",
               a: "The path bends the opposite way. Radius and speed stay the same because the force magnitude is unchanged and the force does no work."
             }
           ],
@@ -597,7 +597,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What if the same change takes 0.050 s?",
+              q: "The flux per turn in a 100-turn coil falls from 0.006 Wb to 0.002 Wb in 0.050 s. Calculate the mean induced emf magnitude.",
               a: "The change is four times faster, so mean emf magnitude is 8 V."
             }
           ],
@@ -657,7 +657,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What stopping potential magnitude is required? Would brighter light change it at fixed frequency?",
+              q: "Photons of energy 4.5 eV strike a surface with work function 2.0 eV. Find the stopping potential magnitude. Would brighter light at the same frequency change it?",
               a: "2.5 V stops the fastest electrons. Greater intensity can increase photocurrent but leaves maximum kinetic energy unchanged."
             }
           ],
@@ -684,7 +684,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "After how many half-lives would the measured rate reach 70 counts/min?",
+              q: "A detector initially reads 420 counts/min including a constant background of 20 counts/min. How many half-lives pass before the reading reaches 70 counts/min?",
               a: "Net rate = 70 − 20 = 50. The original 400 halves to 200, 100 and 50 in three half-lives."
             }
           ],

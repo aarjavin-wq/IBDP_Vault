@@ -1,749 +1,974 @@
 IBV.add({
-  id: "physics",
-  syllabus: "Guide for first assessment 2025",
+  id: "ess",
+  syllabus: "Guide for first assessment 2026",
   intro: [
-    "Physics is organised into five themes (A–E). Subtopics marked **HL** are additional higher level content. Use the IB **data booklet** in the exam — know what's in it and what isn't.",
+    "ESS is an interdisciplinary course (Group 3 and Group 4). From 2026 it is offered at **HL**: HL students study the same eight topics in more depth plus three **HL lenses** — environmental law, environmental economics and environmental ethics.",
     "",
-    "AI-assisted revision notes and original practice questions. Videos are supplementary."
+    "Includes AI-assisted revision notes and original practice questions. Videos are supplementary resources."
   ],
   assessment: [
     [
       "Paper 1",
-      "2 h · Paper 1A multiple-choice + Paper 1B data-based questions",
-      "36%"
+      "2 h · case-study based paper using a resource booklet (70 marks)",
+      "30%"
     ],
     [
       "Paper 2",
-      "2 h 30 · short-answer and extended-response questions",
-      "44%"
+      "2 h 30 · short-answer, data-based and extended-response questions (80 marks)",
+      "50%"
     ],
     [
       "Internal assessment",
-      "Scientific investigation (report of max 3,000 words)",
+      "Individual investigation — your own research question, data collection and analysis",
       "20%"
     ]
   ],
   generalTips: [
-    "Always show the equation, substitution, answer and unit.",
-    "Give final answers to an appropriate number of significant figures (match the data).",
-    "Read graphs carefully: check the axes' units and powers of ten."
+    "Learn the definitions word-for-word — many marks are for precise terminology.",
+    "Use named, located case studies with data (place, year, figures).",
+    "For \"evaluate\" and \"discuss\" questions, show more than one environmental value system (EVS) perspective.",
+    "Draw systems diagrams with labelled storages (boxes) and flows (arrows)."
   ],
   units: [
     {
-      title: "A. Space, time and motion",
+      title: "Topic 1: Foundation",
       topics: [
         {
-          num: "A.1",
-          title: "Kinematics",
+          num: "1.1",
+          title: "Perspectives",
           summary: [
-            "Kinematics describes motion using displacement $s$, velocity $v$, acceleration $a$ and time $t$.",
+            "A dam can supply electricity while flooding habitats. An ecocentric argument gives the river’s ecological integrity weight in its own right. A technocentric response might favour engineering solutions such as fish passages.",
             "",
-            "### Equations of motion (constant acceleration)",
-            "$$v = u + at$$",
-            "$$s = ut + \\tfrac{1}{2}at^2$$",
-            "$$v^2 = u^2 + 2as$$",
-            "$$s = \\frac{(u+v)}{2}t$$",
-            "",
-            "### Graphs",
-            "- Gradient of a displacement–time graph = velocity",
-            "- Gradient of a velocity–time graph = acceleration",
-            "- Area under a velocity–time graph = displacement",
-            "",
-            "### Projectile motion (no air resistance)",
-            "Treat horizontal and vertical motion separately: horizontal velocity is constant; vertical acceleration is $g = 9.8\\ \\text{m s}^{-2}$ downwards.",
-            "",
-            "A change in direction can reduce displacement even as distance increases.",
-            "",
-            "### Worked example",
-            "A runner moves at +4 m/s for 3 s and −2 m/s for 2 s. Displacement is 12 − 4 = 8 m.",
-            "",
-            "[YouTube - A.1 Kinematics](https://www.youtube.com/watch?v=My93lTde2FE)"
+            "[Watch on YouTube - Perspectives](https://www.youtube.com/watch?v=IhXHSYejsr4)"
           ],
           terms: [
             [
-              "Displacement",
-              "Distance moved in a particular direction (vector)."
-            ],
-            [
-              "Velocity",
-              "Rate of change of displacement (vector)."
-            ],
-            [
-              "Speed",
-              "Rate of change of distance (scalar)."
-            ],
-            [
-              "Acceleration",
-              "Rate of change of velocity."
-            ],
-            [
-              "Signed area",
-              "Area below the time axis counts negatively."
+              "Environmental value system",
+              "A set of beliefs shaping how someone interprets environmental issues."
             ]
           ],
           questions: [
             {
-              q: "A car accelerates uniformly from rest to $20\\ \\text{m s}^{-1}$ in 8.0 s. Calculate the distance travelled.",
-              marks: 2,
+              q: "Why might two groups accept the same environmental impact study of a proposed hydroelectric dam but disagree about building it?",
+              a: "They may give different weights to displaced communities, electricity access and species loss."
+            }
+          ],
+          tips: [
+            "Link each value to a decision."
+          ]
+        },
+        {
+          num: "1.2",
+          title: "Systems",
+          summary: [
+            "A **system** is a set of interrelated parts working together to make a complex whole. Systems are shown as **storages** (stocks) linked by **flows**.",
+            "",
+            "### Types of system",
+            "| System | Exchanges energy? | Exchanges matter? | Example |",
+            "|---|---|---|---|",
+            "| Open | Yes | Yes | Most ecosystems (a forest, a lake) |",
+            "| Closed | Yes | No | Earth (approximately) |",
+            "| Isolated | No | No | Does not exist naturally (the universe as a whole) |",
+            "",
+            "### Flows",
+            "- **Transfer** — moves matter or energy to a new place without changing its state (e.g. water flowing in a river)",
+            "- **Transformation** — changes the state, or forms a new product (e.g. evaporation; photosynthesis)",
+            "",
+            "### Feedback loops",
+            "- **Negative feedback** — counteracts change and returns the system to equilibrium (stabilising). e.g. predator–prey populations.",
+            "- **Positive feedback** — amplifies change, moving the system away from equilibrium (destabilising). e.g. melting ice → lower albedo → more warming → more melting.",
+            "",
+            "A **tipping point** is the critical threshold beyond which a system shifts to a new equilibrium — often driven by positive feedback. **Resilience** is a system's ability to avoid tipping points and maintain stability.",
+            "",
+            "Warming melts reflective ice. Darker water absorbs more sunlight, increasing warming. Each step reinforces the initial change.",
+            "",
+            "[Watch on YouTube - Systems](https://www.youtube.com/watch?v=birbpwqbQxw)"
+          ],
+          terms: [
+            [
+              "Open system",
+              "Exchanges both energy and matter with its surroundings."
+            ],
+            [
+              "Closed system",
+              "Exchanges energy but not matter with its surroundings."
+            ],
+            [
+              "Isolated system",
+              "Exchanges neither energy nor matter with its surroundings."
+            ],
+            [
+              "Negative feedback",
+              "A loop that counteracts deviation and stabilises the system."
+            ],
+            [
+              "Positive feedback",
+              "A loop that amplifies deviation and destabilises the system."
+            ],
+            [
+              "Steady-state equilibrium",
+              "A system with continuous inputs and outputs whose overall state stays roughly constant."
+            ],
+            [
+              "Tipping point",
+              "A critical threshold where a small change pushes a system into a new, often irreversible, state."
+            ],
+            [
+              "Resilience",
+              "The ability of a system to maintain stability and avoid tipping points."
+            ],
+            [
+              "Feedback",
+              "A process in which a change affects the conditions that produced it."
+            ]
+          ],
+          questions: [
+            {
+              q: "Distinguish between positive and negative feedback, using an example of each.",
+              marks: 4,
               a: [
-                "Using $s = \\frac{(u+v)}{2}t$:",
-                "Substitute: $s = \\frac{(0+20)}{2} \\times 8.0$",
-                "Therefore, $s = 80\\ \\text{m}$"
+                "- Negative feedback counteracts change and stabilises the system [1], e.g. more prey → more predators → prey numbers fall [1].",
+                "- Positive feedback amplifies change and destabilises the system [1], e.g. warming melts ice → lower albedo → more warming [1]."
               ]
             },
             {
-              q: "A runner moves at +4 m/s for 3 s, then −2 m/s for 2 s. Find the total distance travelled.",
-              a: "Add the magnitudes of the two displacements. 12 + 4 = 16 m."
+              q: "Warming melts reflective sea ice, exposing darker water that absorbs more solar energy. How would you close the feedback loop on a diagram?",
+              a: "Draw an arrow from greater absorption back to higher temperature."
             }
           ],
           tips: [
-            "Choose a positive direction first."
+            "\"Distinguish\" questions need both sides of the contrast in each point — use \"whereas\".",
+            "Label arrows with processes."
           ]
         },
         {
-          num: "A.2",
-          title: "Forces and momentum",
+          num: "1.3",
+          title: "Sustainability",
           summary: [
-            "Momentum is a vector. The area under a resultant force–time graph gives impulse. Total momentum is conserved when external impulse is negligible.",
+            "A fishery harvesting 120 tonnes when its stock grows by 90 tonnes annually loses 30 tonnes each year if other flows are zero. Economic returns can temporarily conceal depletion.",
             "",
-            "### Worked example",
-            "A 0.20 kg ball rebounds from +5 to −3 m/s. Its impulse is 0.20(−3 − 5) = −1.6 N s.",
-            "",
-            "[YouTube - A.2 Forces and momentum](https://www.youtube.com/watch?v=bf-Z3l7GXws)"
+            "[Watch on YouTube - Sustainability](https://www.youtube.com/watch?v=RcNKHQb8QIc)"
           ],
           terms: [
             [
-              "Impulse",
-              "Change in momentum, measured in N s."
+              "Biocapacity",
+              "The capacity of ecosystems to regenerate resources and absorb certain wastes."
             ]
           ],
           questions: [
             {
-              q: "A 0.20 kg ball rebounds from +5 to −3 m/s in 0.040 s. Calculate the average resultant force.",
-              a: "Divide impulse by time. −1.6/0.040 = −40 N, opposite to the initial motion."
+              q: "A fish stock currently grows by 90 tonnes per year before fishing. Would a permanent annual catch quota of 90 tonnes guarantee sustainability?",
+              a: "Recruitment varies, and harvesting can damage habitats or catch juveniles. Monitor stock structure and adjust the quota."
             }
           ],
           tips: [
-            "Give the rebound velocity the opposite sign."
-          ]
-        },
-        {
-          num: "A.3",
-          title: "Work, energy and power",
-          summary: [
-            "A constant force does work W = Fs cos θ, where θ is the angle to displacement. Power measures the rate of energy transfer.",
-            "",
-            "### Worked example",
-            "A motor lifts 20 kg by 3.0 m in 4.0 s. Useful power = mgh/t = 20 × 9.81 × 3/4 ≈ 147 W.",
-            "",
-            "[YouTube - A.3 Work, energy and power](https://www.youtube.com/watch?v=1zVaBnWwf6E)"
-          ],
-          terms: [
-            [
-              "Efficiency",
-              "Useful energy output divided by total energy input."
-            ]
-          ],
-          questions: [
-            {
-              q: "A motor draws 210 W while lifting 20 kg through 3.0 m in 4.0 s. Calculate its efficiency using g = 9.81 m/s².",
-              a: "147.15/210 ≈ 0.70, or 70%."
-            }
-          ],
-          tips: [
-            "Compare powers measured over the same interval."
-          ]
-        },
-        {
-          num: "A.4",
-          title: "Rigid body mechanics",
-          hl: true,
-          summary: [
-            "Torque equals force times perpendicular distance from the axis to its line of action. For a fixed axis, net torque equals moment of inertia times angular acceleration.",
-            "",
-            "### Worked example",
-            "A perpendicular 12 N force acts 0.25 m from a pivot. Torque = 12 × 0.25 = 3.0 N m.",
-            "",
-            "[YouTube - A.4 Rigid body mechanics](https://www.youtube.com/watch?v=MGdZvfYwcvk)"
-          ],
-          terms: [
-            [
-              "Torque",
-              "Turning effect of a force about an axis."
-            ]
-          ],
-          questions: [
-            {
-              q: "A 12 N force acts perpendicularly 0.25 m from a pivot. Find the angular acceleration for I = 0.60 kg m² if no other torque acts.",
-              a: "α = 3.0/0.60 = 5.0 rad/s²."
-            }
-          ],
-          tips: [
-            "A force directed through the pivot produces zero torque."
-          ]
-        },
-        {
-          num: "A.5",
-          title: "Galilean and special relativity",
-          hl: true,
-          summary: [
-            "Galilean velocity addition works well at low speeds. In special relativity all inertial observers measure the same vacuum light speed. A moving clock ticks more slowly in the observer’s frame.",
-            "",
-            "### Worked example",
-            "At v = 0.60c, γ = 1/√(1 − 0.60²) = 1.25. Two ticks 4.0 μs apart on board are 5.0 μs apart in the lab.",
-            "",
-            "[YouTube - A.5 Galilean and special relativity](https://www.youtube.com/watch?v=QzYqVGgdu8M)"
-          ],
-          terms: [
-            [
-              "Proper time",
-              "Time between two events measured in the frame where they occur at the same position."
-            ]
-          ],
-          questions: [
-            {
-              q: "A spacecraft of proper length 100 m moves lengthwise at 0.60c relative to a lab. What length does the lab measure?",
-              a: "The rest length contracts to 100/1.25 = 80 m."
-            }
-          ],
-          tips: [
-            "Identify which frame measures the rest length or proper time."
+            "State the timescale of your judgement."
           ]
         }
       ]
     },
     {
-      title: "B. The particulate nature of matter",
+      title: "Topic 2: Ecology",
       topics: [
         {
-          num: "B.1",
-          title: "Thermal energy transfers",
-          summary: [
-            "Energy transfers by conduction, convection and radiation. During heating without a phase change, Q = mcΔT. During a phase change at constant temperature, Q = mL.",
-            "",
-            "### Worked example",
-            "Heating 0.50 kg of water by 10 K takes 0.50 × 4200 × 10 = 21,000 J.",
-            "",
-            "[YouTube - B.1 Thermal energy transfers](https://www.youtube.com/watch?v=5LgZKj89Zkk)"
-          ],
+          num: "2.1",
+          title: "Individuals, populations, communities and ecosystems",
           terms: [
             [
-              "Specific heat capacity",
-              "Energy needed per kilogram per kelvin of temperature rise."
+              "Species",
+              "A group of organisms that can interbreed to produce fertile offspring."
+            ],
+            [
+              "Population",
+              "A group of organisms of the same species living in the same area at the same time, which can interbreed."
+            ],
+            [
+              "Community",
+              "A group of populations living and interacting in the same area."
+            ],
+            [
+              "Ecosystem",
+              "A community and the physical environment it interacts with."
+            ],
+            [
+              "Fundamental niche",
+              "The full range of conditions and resources a species could use in the absence of competition."
+            ],
+            [
+              "Realised niche",
+              "The actual range of conditions and resources a species uses, given competition and other limiting factors."
+            ],
+            [
+              "Quadrat",
+              "A frame enclosing a known area for sampling."
             ]
+          ],
+          summary: [
+            "A pond community includes interacting populations. Add light, nutrients and water chemistry to study the ecosystem. For rooted plants, use randomly located quadrats to estimate density.",
+            "",
+            "[Watch on YouTube - Individuals, populations, communities and ecosystems](https://www.youtube.com/watch?v=v6ubvEJ3KGM)"
           ],
           questions: [
             {
-              q: "How long does a 700 W heater take to warm 0.50 kg of water by 10 K without losses? Use c = 4200 J/(kg K).",
-              a: "t = Q/P = 21,000/700 = 30 s."
+              q: "A survey counts 60 plants in ten 0.5 m² quadrats. Estimate density.",
+              a: "The sampled area is 5 m², giving 12 plants per m². Clustering can reduce precision."
             }
           ],
           tips: [
-            "Identify which parts of a heating curve involve a change of state."
+            "Include units and explain site selection."
           ]
         },
         {
-          num: "B.2",
-          title: "Greenhouse effect",
+          num: "2.2",
+          title: "Energy and biomass in ecosystems",
           summary: [
-            "Earth absorbs sunlight and emits infrared radiation. Greenhouse gases absorb and emit infrared radiation. Increased absorption can initially reduce the energy escaping to space, leading to warming.",
+            "Energy enters ecosystems through **photosynthesis** and is lost at each trophic level, mainly as heat from respiration. Typically only about **10%** is passed on to the next trophic level, which limits food chains to a few levels.",
             "",
-            "### Worked example",
-            "With mean incoming radiation of 340 W/m² and albedo 0.30, absorbed power per area is 340 × 0.70 = 238 W/m².",
+            "### Productivity",
+            "$$NPP = GPP - R$$",
+            "$$NSP = GSP - R$$",
             "",
-            "[YouTube - B.2 Greenhouse effect](https://www.youtube.com/watch?v=nM-kyF1smOc)"
+            "### Ecological pyramids",
+            "- **Numbers** — can be inverted (e.g. one tree, many insects)",
+            "- **Biomass** — can be inverted in some aquatic systems",
+            "- **Productivity (energy)** — never inverted, because energy is lost at every level",
+            "",
+            "### Pollutants in food chains",
+            "Persistent, non-biodegradable pollutants (e.g. DDT, mercury) build up inside organisms (**bioaccumulation**) and reach higher concentrations at higher trophic levels (**biomagnification**).",
+            "",
+            "Energy enters most food webs through photosynthesis. Respiration dissipates energy as heat, while uneaten biomass and waste can support decomposers.",
+            "",
+            "[Watch on YouTube - Energy and biomass in ecosystems](https://www.youtube.com/watch?v=v6ubvEJ3KGM)"
           ],
           terms: [
             [
-              "Albedo",
-              "Fraction of incident radiation reflected."
+              "Gross primary productivity (GPP)",
+              "The total gain in energy or biomass per unit area per unit time fixed by photosynthesis in producers."
+            ],
+            [
+              "Net primary productivity (NPP)",
+              "GPP minus energy lost through respiration — the energy available to consumers."
+            ],
+            [
+              "Gross secondary productivity (GSP)",
+              "The total energy or biomass assimilated by consumers (food eaten minus faecal loss)."
+            ],
+            [
+              "Net secondary productivity (NSP)",
+              "GSP minus respiratory losses."
+            ],
+            [
+              "Bioaccumulation",
+              "The build-up of a persistent pollutant within an individual organism over its lifetime."
+            ],
+            [
+              "Biomagnification",
+              "The increase in concentration of a persistent pollutant at successively higher trophic levels."
+            ],
+            [
+              "Trophic transfer efficiency",
+              "Percentage of production passed to the next trophic level."
             ]
           ],
           questions: [
             {
-              q: "Mean incident radiation is 340 W/m². Calculate how much absorbed power per unit area changes when albedo falls from 0.30 to 0.25.",
-              a: "Absorption rises to 255 W/m², an increase of 17 W/m²."
+              q: "Explain why pyramids of productivity are never inverted.",
+              marks: 2,
+              a: [
+                "- Energy is lost at each trophic level, mainly as heat through respiration [1].",
+                "- So each level must have less energy flowing through it than the level below (second law of thermodynamics) [1]."
+              ]
+            },
+            {
+              q: "Producers store 8,000 kJ and herbivores produce 640 kJ over the same area and period. Calculate transfer efficiency.",
+              a: "640 ÷ 8,000 × 100 = 8%."
             }
           ],
           tips: [
-            "Check whether incoming intensity is already averaged over Earth."
+            "Don't mix up **bioaccumulation** (one organism, over time) and **biomagnification** (along the food chain).",
+            "Compare production over equal periods."
           ]
         },
         {
-          num: "B.3",
-          title: "Gas laws",
+          num: "2.3",
+          title: "Biogeochemical cycles",
           summary: [
-            "For a fixed amount of ideal gas, PV/T is constant. Faster particle motion at higher temperature increases momentum transfer to the walls at constant volume.",
+            "Photosynthesis moves atmospheric carbon into biomass. Respiration and decomposition return it. Nitrogen fixation converts atmospheric nitrogen into usable compounds, while denitrification returns nitrogen gas to the atmosphere.",
             "",
-            "### Worked example",
-            "A sealed rigid container at 300 K and 100 kPa reaches 450 K. Pressure becomes 100 × 450/300 = 150 kPa.",
-            "",
-            "[YouTube - B.3 Gas laws](https://www.youtube.com/watch?v=APiwl_Xp_0Q)"
+            "[Watch on YouTube - Biogeochemical cycles](https://www.youtube.com/watch?v=aLuSi_6Ol8M)"
           ],
           terms: [
             [
-              "Ideal gas",
-              "A model with negligible particle volume and no intermolecular forces between collisions."
+              "Carbon sink",
+              "A store taking in more carbon than it releases over a given period."
             ]
           ],
           questions: [
             {
-              q: "A fixed amount of ideal gas starts at 100 kPa. Find its pressure after the volume doubles at constant temperature.",
-              a: "Pressure halves to 50 kPa because PV stays constant."
+              q: "Why can clearing a forest raise atmospheric carbon twice over?",
+              a: "Burning or decay releases stored carbon. Fewer trees also reduce future uptake."
             }
           ],
           tips: [
-            "Use absolute pressure and kelvin."
+            "Separate changes in stocks from changes in flows."
           ]
         },
         {
-          num: "B.4",
-          title: "Thermodynamics",
-          hl: true,
+          num: "2.4",
+          title: "Climate and biomes",
           summary: [
-            "Taking work done by the gas as positive, ΔU = Q − W. The area under a pressure–volume curve gives work done during a quasi-static expansion.",
+            "Temperature affects the length of the growing season. Rainfall and evaporation determine water availability. Seasonal drought can favour grasses and fire-tolerant trees over a closed forest canopy.",
             "",
-            "### Worked example",
-            "A gas absorbs 500 J and does 180 J of work. Its internal energy rises by 320 J.",
-            "",
-            "[YouTube - B.4 Thermodynamics](https://www.youtube.com/watch?v=uJG4jkAlRqU)"
+            "[Watch on YouTube - Climate and biomes](https://www.youtube.com/watch?v=YPt6jRfviPg)"
           ],
           terms: [
             [
-              "Internal energy",
-              "Total microscopic kinetic and potential energy of the particles."
+              "Biome",
+              "A large ecological region characterised by climate and dominant vegetation."
             ]
           ],
           questions: [
             {
-              q: "What happens during adiabatic compression when 90 J of work is done on the gas?",
-              a: "Q = 0 and W = −90 J. Internal energy rises by 90 J."
+              q: "Why might equal annual rainfall support different vegetation?",
+              a: "Concentrated rainfall can leave months of water stress. Higher temperatures also increase evaporative demand."
             }
           ],
           tips: [
-            "State your work sign convention."
+            "Read monthly patterns on climate graphs."
           ]
         },
         {
-          num: "B.5",
-          title: "Current and circuits",
+          num: "2.5",
+          title: "Zonation, succession and change in ecosystems",
           summary: [
-            "Series components share current. Parallel branches share potential difference. Electrical power is P = VI.",
+            "- **Zonation** = change in community along an **environmental gradient** (space), e.g. altitude on a mountain, or a rocky shore.",
+            "- **Succession** = change in community over **time**.",
             "",
-            "### Worked example",
-            "Across 12 V, parallel resistors of 6 Ω and 3 Ω draw 2 A and 4 A. Total current is 6 A, so equivalent resistance is 2 Ω.",
+            "### Succession",
+            "- **Primary** succession starts on bare, lifeless substrate with no soil (e.g. new volcanic rock).",
+            "- **Secondary** succession starts where soil already exists after a disturbance (e.g. abandoned farmland, after a fire).",
             "",
-            "[YouTube - B.5 Current and circuits](https://www.youtube.com/watch?v=r-DMfJZQiXA)"
+            "Stages: pioneer species (often r-strategists) → seral stages → **climax community** (often dominated by K-strategists). Over succession, typically: soil depth, biomass, biodiversity and complexity increase; NPP is high in early-middle stages and GPP ≈ R at climax.",
+            "",
+            "Human activity can halt succession, creating a **plagioclimax** (e.g. grazing or burning).",
+            "",
+            "On exposed rock, weathering and organic matter accumulation gradually create soil. After a fire, surviving soil and seeds can accelerate recovery.",
+            "",
+            "[Watch on YouTube - Zonation, succession and change in ecosystems](https://www.youtube.com/watch?v=4J8lciSyPPc)"
           ],
           terms: [
             [
-              "Resistance",
-              "Potential difference divided by current."
+              "Zonation",
+              "Change in community composition along an environmental gradient."
+            ],
+            [
+              "Succession",
+              "Change in community composition over time."
+            ],
+            [
+              "Pioneer species",
+              "The first species to colonise a bare area, able to tolerate harsh conditions."
+            ],
+            [
+              "Climax community",
+              "The relatively stable final community at the end of succession."
+            ],
+            [
+              "Plagioclimax",
+              "A community prevented from reaching climax by human activity."
+            ],
+            [
+              "r-strategist",
+              "Species with many offspring, little parental care, short lifespans — good colonisers."
+            ],
+            [
+              "K-strategist",
+              "Species with few offspring, high parental care, long lifespans — good competitors in stable environments."
             ]
+          ],
+          tips: [
+            "Zonation = **space**; succession = **time**. Say this explicitly in \"distinguish\" questions.",
+            "Identify the variable changing along the transect."
           ],
           questions: [
             {
-              q: "A 12 V supply powers 6 Ω and 3 Ω resistors in parallel. Find total power and energy transferred in 10 s.",
-              a: "P = 12 × 6 = 72 W. Energy = 72 × 10 = 720 J."
+              q: "Does a sequence of plants along a shoreline prove succession?",
+              a: "It shows spatial zonation. Repeated observations over time are needed to demonstrate succession."
             }
-          ],
-          tips: [
-            "Parallel resistance must be below the smallest branch resistance."
           ]
         }
       ]
     },
     {
-      title: "C. Wave behaviour",
+      title: "Topic 3: Biodiversity and conservation",
       topics: [
         {
-          num: "C.1",
-          title: "Simple harmonic motion",
+          num: "3.1",
+          title: "Biodiversity and evolution",
           summary: [
-            "In simple harmonic motion acceleration is proportional to displacement and directed towards equilibrium. Hence a = −ω²x. Speed peaks at equilibrium.",
+            "Mutations introduce variation. If a heritable trait improves reproductive success, its frequency may rise across generations. Restricted gene flow can allow populations to diverge.",
             "",
-            "### Worked example",
-            "For ω = 4.0 rad/s and x = +0.15 m, acceleration is −16 × 0.15 = −2.4 m/s².",
-            "",
-            "[YouTube - C.1 Simple harmonic motion](https://www.youtube.com/watch?v=-1QZcOyU5aY)"
+            "[Watch on YouTube - Biodiversity and evolution](https://www.youtube.com/watch?v=8d-5GN0kl0E)"
           ],
           terms: [
             [
-              "Angular frequency",
-              "Rate of change of phase in radians per second."
+              "Genetic diversity",
+              "Variation in inherited characteristics within a population or species."
             ]
           ],
           questions: [
             {
-              q: "An oscillator has angular frequency 4.0 rad/s. Calculate its period.",
-              a: "T = 2π/ω = 2π/4 ≈ 1.57 s."
+              q: "Can two forests with ten species differ in diversity?",
+              a: "Yes. One may be dominated by one species while the other has more even abundances."
             }
           ],
           tips: [
-            "Keep the negative sign in the acceleration equation."
+            "Distinguish richness from evenness."
           ]
         },
         {
-          num: "C.2",
-          title: "Wave model",
+          num: "3.2",
+          title: "Human impact on biodiversity",
           summary: [
-            "A wave transfers energy. Its speed is v = fλ. In transverse waves the oscillations are perpendicular to propagation, while longitudinal oscillations are parallel.",
+            "Roads can separate breeding populations and increase exposed habitat edges. Smaller isolated populations are vulnerable to chance events and loss of genetic variation.",
             "",
-            "### Worked example",
-            "A sound wave at 680 Hz travels at 340 m/s. Its wavelength is 340/680 = 0.50 m.",
-            "",
-            "[YouTube - C.2 Wave model](https://www.youtube.com/watch?v=dixl38zA3nw)"
+            "[Watch on YouTube - Human impact on biodiversity](https://www.youtube.com/watch?v=8d-5GN0kl0E)"
           ],
           terms: [
             [
-              "Wavelength",
-              "Shortest distance between points in phase along the direction of travel."
+              "Fragmentation",
+              "Division of continuous habitat into smaller isolated patches."
             ]
           ],
           questions: [
             {
-              q: "A 680 Hz wave crosses a stationary boundary into a medium where it travels at 510 m/s. Find its new wavelength.",
-              a: "Frequency stays at 680 Hz, so λ = 510/680 = 0.75 m."
+              q: "Why might a road affect forest birds even when few trees are removed?",
+              a: "Some birds avoid crossing open ground. Reduced movement limits mating opportunities and recolonisation."
             }
           ],
           tips: [
-            "Read period from a time graph and wavelength from a distance graph."
+            "Trace one pressure to a measurable population change."
           ]
         },
         {
-          num: "C.3",
-          title: "Wave phenomena",
+          num: "3.3",
+          title: "Conservation and regeneration",
           summary: [
-            "For two coherent sources in phase, constructive interference occurs at whole wavelengths of path difference. Half-integer multiples produce destructive interference.",
+            "Protected areas retain ecological interactions. Captive breeding can protect small populations during a crisis. Reintroduction depends on addressing the original threat and restoring suitable habitat.",
             "",
-            "### Worked example",
-            "Two paths differ by 0.90 m for waves of wavelength 0.60 m. The difference is 1.5 wavelengths, so interference is destructive.",
-            "",
-            "[YouTube - C.3 Wave phenomena](https://www.youtube.com/watch?v=WwryblPiyKk)"
+            "[Watch on YouTube - Conservation and regeneration](https://www.youtube.com/watch?v=8d-5GN0kl0E)"
           ],
           terms: [
             [
-              "Coherence",
-              "A stable phase difference between waves of the same frequency."
+              "In situ conservation",
+              "Protecting a species within its natural habitat."
             ]
           ],
           questions: [
             {
-              q: "Two coherent sources emit in phase at wavelength 0.60 m. What interference occurs at a path difference of 1.20 m?",
-              a: "1.20/0.60 = 2 wavelengths. The waves arrive in phase and reinforce."
+              q: "How would you judge a wildlife corridor?",
+              a: "Compare movement, breeding and gene flow before and after construction against similar unconnected patches. Monitor disease spread too."
             }
           ],
           tips: [
-            "Complete cancellation also requires equal amplitudes."
-          ]
-        },
-        {
-          num: "C.4",
-          title: "Standing waves and resonance",
-          summary: [
-            "Oppositely travelling waves of equal frequency and amplitude form fixed nodes and antinodes. Resonance produces a large response when a driving frequency approaches a natural frequency.",
-            "",
-            "### Worked example",
-            "A string fixed at both ends has length 0.80 m. Its fundamental wavelength is 1.60 m. At 160 m/s its fundamental frequency is 100 Hz.",
-            "",
-            "[YouTube - C.4 Standing waves and resonance](https://www.youtube.com/watch?v=y9nfEU9KY0E)"
-          ],
-          terms: [
-            [
-              "Node",
-              "Point of zero amplitude on a standing wave."
-            ]
-          ],
-          questions: [
-            {
-              q: "A string fixed at both ends is 0.80 m long. Waves travel at 160 m/s. Find the frequency and wavelength of the third harmonic.",
-              a: "Three half-wavelengths fit the string. λ = 1.60/3 ≈ 0.533 m and f = 300 Hz."
-            }
-          ],
-          tips: [
-            "Neighbouring nodes are half a wavelength apart."
-          ]
-        },
-        {
-          num: "C.5",
-          title: "Doppler effect",
-          summary: [
-            "A sound source approaching a stationary listener emits successive wavefronts from progressively closer points. Their spacing decreases, so observed frequency rises.",
-            "",
-            "### Worked example",
-            "For sound speed 340 m/s and a 500 Hz source approaching at 20 m/s, observed frequency is 500 × 340/(340 − 20) ≈ 531 Hz.",
-            "",
-            "[YouTube - C.5 Doppler effect](https://www.youtube.com/watch?v=5g74aoNfv2w)"
-          ],
-          terms: [
-            [
-              "Doppler shift",
-              "Change in observed frequency caused by relative motion along the line of sight."
-            ]
-          ],
-          questions: [
-            {
-              q: "A 500 Hz source moves directly away from a stationary observer at 20 m/s. Sound travels at 340 m/s. Find the observed frequency.",
-              a: "500 × 340/(340 + 20) ≈ 472 Hz."
-            }
-          ],
-          tips: [
-            "Check that an approaching source gives a higher frequency."
+            "Use outcomes beyond hectares protected."
           ]
         }
       ]
     },
     {
-      title: "D. Fields",
+      title: "Topic 4: Water",
       topics: [
         {
-          num: "D.1",
-          title: "Gravitational fields",
+          num: "4.1",
+          title: "Water systems",
           summary: [
-            "Outside a spherical mass, g = GM/r² and points towards the centre. Circular orbital motion requires inward acceleration v²/r.",
+            "Precipitation may be intercepted, infiltrate soil or run over the surface. Water leaves through evapotranspiration and river discharge. Storage changes when inputs differ from outputs.",
             "",
-            "### Worked example",
-            "At twice Earth’s radius from its centre, field strength is 9.8/4 = 2.45 N/kg.",
-            "",
-            "[YouTube - D.1 Gravitational fields](https://www.youtube.com/watch?v=sb8gZopppZ8)"
+            "[Watch on YouTube - Water systems](https://www.youtube.com/watch?v=al-do-HGuIk)"
           ],
           terms: [
             [
-              "Gravitational field strength",
-              "Gravitational force per unit mass."
+              "Drainage basin",
+              "Land draining to a common outlet."
             ]
           ],
           questions: [
             {
-              q: "Find the force on a 60 kg satellite at twice Earth’s radius from its centre. Take surface gravity as 9.8 N/kg.",
-              a: "F = mg = 60 × 2.45 = 147 N towards Earth."
+              q: "Rainfall is 900 mm, evapotranspiration 500 mm and runoff 350 mm. Find the storage change.",
+              a: "Assuming no other flows, storage increases by 50 mm over the period."
             }
           ],
           tips: [
-            "Add altitude to the planet’s radius before applying the inverse square law."
+            "State the boundary and period."
           ]
         },
         {
-          num: "D.2",
-          title: "Electric and magnetic fields",
-          summary: [
-            "Between large parallel plates away from the edges, E ≈ V/d. Electric fields act on stationary charges. A magnetic field exerts force on a moving charge with a velocity component perpendicular to the field.",
-            "",
-            "### Worked example",
-            "A 120 V difference across 0.030 m gives E = 4000 N/C.",
-            "",
-            "[YouTube - D.2 Electric and magnetic fields](https://www.youtube.com/watch?v=EWwf2-kheCs)"
-          ],
+          num: "4.2",
+          title: "Water access, use and security",
           terms: [
             [
-              "Electric field strength",
-              "Force per unit positive test charge."
+              "Physical water scarcity",
+              "Not enough water is available to meet demand — e.g. arid regions."
+            ],
+            [
+              "Economic water scarcity",
+              "Water is available but people lack the money or infrastructure to access it."
+            ],
+            [
+              "Water security",
+              "Reliable access to enough safe water for health, livelihoods and production."
             ]
+          ],
+          summary: [
+            "A river can carry abundant water past households that lack treatment or distribution systems. Pumping groundwater may improve access today while reducing future supplies if withdrawals exceed recharge.",
+            "",
+            "[Watch on YouTube - Water access, use and security](https://www.youtube.com/watch?v=otrpxtAmDAk)"
           ],
           questions: [
             {
-              q: "Find the force on a −2.0 μC charge between parallel plates 0.030 m apart with a 120 V potential difference. State its direction relative to the field.",
-              a: "F = qE = −0.0080 N along the chosen field axis, so the force opposes the field."
+              q: "Why might desalination have limited benefits inland?",
+              a: "Energy costs and pipelines can make delivery unaffordable. Concentrated brine also requires management."
             }
           ],
           tips: [
-            "Convert microcoulombs to coulombs."
+            "Distinguish water availability from affordable access."
           ]
         },
         {
-          num: "D.3",
-          title: "Motion in electromagnetic fields",
+          num: "4.3",
+          title: "Aquatic food production systems",
           summary: [
-            "For perpendicular entry into a uniform magnetic field, the magnetic force supplies centripetal acceleration. The radius is r = mv/(the magnitude of q times B).",
+            "Fish cages can concentrate waste and disease. Seaweed absorbs dissolved nutrients, while shellfish filter suspended particles. Combining species may recover some waste where currents and stocking densities are suitable.",
             "",
-            "### Worked example",
-            "A particle with mass 2 × 10⁻⁶ kg, charge 4 × 10⁻⁶ C and speed 3 m/s enters a 0.50 T field perpendicularly. Its radius is 3 m.",
-            "",
-            "[YouTube - D.3 Motion in electromagnetic fields](https://www.youtube.com/watch?v=bOg2Nk5xt6s)"
+            "[Watch on YouTube - Aquatic food production systems](https://www.youtube.com/watch?v=JYZpxRy5Mfg)"
           ],
           terms: [
             [
-              "Magnetic force",
-              "A force perpendicular to both velocity and magnetic field for a moving charge."
+              "Aquaculture",
+              "Cultivation of aquatic organisms under managed conditions."
             ]
           ],
           questions: [
             {
-              q: "A particle enters a uniform magnetic field perpendicularly. What happens to its circular path and speed if only its charge sign reverses?",
-              a: "The path bends the opposite way. Radius and speed stay the same because the force magnitude is unchanged and the force does no work."
+              q: "Does farming fish always reduce pressure on wild stocks?",
+              a: "Feed may contain wild fish. The outcome depends on species, feed sources and whether farmed fish replace wild catch."
             }
           ],
           tips: [
-            "Only the perpendicular velocity component determines the helical radius."
+            "Compare inputs per unit of edible output."
           ]
         },
         {
-          num: "D.4",
-          title: "Induction",
-          hl: true,
+          num: "4.4",
+          title: "Water pollution",
           summary: [
-            "Faraday’s law relates induced emf to the rate of change of flux linkage. Lenz’s law gives the direction opposing the change.",
+            "Fertiliser runoff can trigger an algal bloom. Shading reduces underwater photosynthesis. When biomass dies, decomposers respire and consume dissolved oxygen, stressing fish.",
             "",
-            "### Worked example",
-            "Flux per turn in a 100-turn coil falls from 0.006 Wb to 0.002 Wb in 0.20 s. Mean emf magnitude = 100 × 0.004/0.20 = 2 V.",
-            "",
-            "[YouTube - D.4 Induction](https://www.youtube.com/watch?v=bPYD2KOlDLQ)"
+            "[Watch on YouTube - Water pollution](https://www.youtube.com/watch?v=OCGE5N2tZ_I)"
           ],
           terms: [
             [
-              "Magnetic flux",
-              "Product of field strength, area and cosine of the angle between the field and the surface normal."
+              "Eutrophication",
+              "Nutrient enrichment of water that can stimulate excessive plant or algal growth."
             ]
           ],
           questions: [
             {
-              q: "The flux per turn in a 100-turn coil falls from 0.006 Wb to 0.002 Wb in 0.050 s. Calculate the mean induced emf magnitude.",
-              a: "The change is four times faster, so mean emf magnitude is 8 V."
+              q: "Why might dissolved oxygen in a pond with an algal bloom reach its lowest level just before sunrise?",
+              a: "Respiration continues overnight while photosynthesis stops. Oxygen can decline until daylight returns."
             }
           ],
           tips: [
-            "Check whether the question already gives flux linkage."
+            "Explain the role of decomposers before predicting fish deaths."
           ]
         }
       ]
     },
     {
-      title: "E. Nuclear and quantum physics",
+      title: "Topic 5: Land",
       topics: [
         {
-          num: "E.1",
-          title: "Structure of the atom",
+          num: "5.1",
+          title: "Soil",
           summary: [
-            "Atoms have discrete energy levels. An emitted photon carries the difference between the initial and final levels. A sufficiently large energy input can remove an electron entirely.",
+            "Organic matter helps bind particles into aggregates. Pores allow air and water movement. Heavy machinery on wet soil can collapse pores, increasing runoff and erosion.",
             "",
-            "### Worked example",
-            "A transition from −3.4 eV to −13.6 eV emits a photon of energy 10.2 eV.",
-            "",
-            "[YouTube - E.1 Structure of the atom](https://www.youtube.com/watch?v=y8YMsfPigCY)"
+            "[Watch on YouTube - Soil](https://www.youtube.com/watch?v=invUp0SX49g)"
           ],
           terms: [
             [
-              "Excitation",
-              "An electron moving to a higher bound energy level."
+              "Soil structure",
+              "Arrangement of soil particles into aggregates and pore spaces."
             ]
           ],
           questions: [
             {
-              q: "How much energy is required to ionise hydrogen from −3.4 eV?",
-              a: "The free electron threshold is 0 eV, so the minimum input is 3.4 eV."
+              q: "How could you test whether compaction affects infiltration?",
+              a: "Apply equal water volumes to replicated compacted and uncompacted plots with similar texture and initial moisture. Compare infiltration times."
             }
           ],
           tips: [
-            "Draw an arrow down for emission and up for absorption."
+            "Control starting moisture."
           ]
         },
         {
-          num: "E.2",
-          title: "Quantum physics",
+          num: "5.2",
+          title: "Agriculture and food",
+          summary: [
+            "Repeated monoculture can favour specialised pests. Rotation can interrupt pest life cycles. Legumes host nitrogen-fixing bacteria and can improve nitrogen availability for later crops if residues remain.",
+            "",
+            "[Watch on YouTube - Agriculture and food](https://www.youtube.com/watch?v=invUp0SX49g)"
+          ],
+          terms: [
+            [
+              "Crop rotation",
+              "Growing different crops in sequence on the same land."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why might a farmer hesitate to adopt rotation?",
+              a: "Alternative crops may have weaker local markets or require new equipment. Long-term soil benefits may arrive after immediate costs."
+            }
+          ],
+          tips: [
+            "Evaluate food output alongside soil condition."
+          ]
+        }
+      ]
+    },
+    {
+      title: "Topic 6: Atmosphere and climate change",
+      topics: [
+        {
+          num: "6.1",
+          title: "Introduction to the atmosphere",
+          summary: [
+            "Incoming solar radiation warms Earth’s surface. The surface emits infrared radiation. Greenhouse gases absorb and re-emit some of this energy. Higher up, stratospheric ozone absorbs ultraviolet radiation and heats its surroundings.",
+            "",
+            "[Watch on YouTube - Introduction to the atmosphere](https://www.youtube.com/watch?v=aU6pxSNDPhs)"
+          ],
+          terms: [
+            [
+              "Troposphere",
+              "Lowest atmospheric layer, where most weather occurs."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why does temperature generally rise with height in the stratosphere?",
+              a: "Ozone absorbs incoming ultraviolet energy, warming the upper part of this layer."
+            }
+          ],
+          tips: [
+            "Distinguish infrared from ultraviolet radiation."
+          ]
+        },
+        {
+          num: "6.2",
+          title: "Climate change — causes and impacts",
+          summary: [
+            "Burning fossil fuels increases atmospheric carbon dioxide. At first, less energy escapes to space at the same temperature. Warming raises ocean volume through thermal expansion and adds water through land ice melt.",
+            "",
+            "[Watch on YouTube - Climate change — causes and impacts](https://www.youtube.com/watch?v=EtW2rrLHs08)"
+          ],
+          terms: [
+            [
+              "Radiative forcing",
+              "A change in Earth’s energy balance caused by an influence such as added greenhouse gases."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why does melting floating ice have little direct effect on sea level?",
+              a: "Floating ice already displaces roughly its own mass of seawater. Land ice adds new water to the ocean."
+            }
+          ],
+          tips: [
+            "Give the physical mechanism behind each impact."
+          ]
+        },
+        {
+          num: "6.3",
+          title: "Climate change — mitigation and adaptation",
+          summary: [
+            "Mitigation limits warming by cutting emissions or increasing carbon removal. Adaptation reduces exposure or vulnerability. Restoring mangroves can store carbon in sediments and reduce wave energy near settlements.",
+            "",
+            "[Watch on YouTube - Climate change — mitigation and adaptation](https://www.youtube.com/watch?v=EtW2rrLHs08)"
+          ],
+          terms: [
+            [
+              "Adaptation",
+              "Adjustment to actual or expected climate impacts."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why might mangrove restoration fail?",
+              a: "Unsuitable tidal conditions can kill seedlings. Coastal development may block inland migration as sea level rises."
+            }
+          ],
+          tips: [
+            "Explain a separate mechanism for each benefit."
+          ]
+        },
+        {
+          num: "6.4",
+          title: "Stratospheric ozone",
+          summary: [
+            "Long-lived CFCs reach the stratosphere, where ultraviolet radiation releases chlorine radicals. Chlorine can destroy ozone repeatedly because it is regenerated. Less ozone allows more UV-B to reach the surface.",
+            "",
+            "[Watch on YouTube - Stratospheric ozone](https://www.youtube.com/watch?v=aU6pxSNDPhs)"
+          ],
+          terms: [
+            [
+              "Ozone depletion",
+              "A reduction in stratospheric ozone abundance."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why does the stratospheric ozone layer take time to recover after controls on CFC emissions?",
+              a: "Existing gases persist for decades and old equipment can continue leaking them."
+            }
+          ],
+          tips: [
+            "Connect the Montreal Protocol to controls on ozone-depleting substances."
+          ]
+        }
+      ]
+    },
+    {
+      title: "Topic 7: Natural resources",
+      topics: [
+        {
+          num: "7.1",
+          title: "Natural resources — uses and management",
+          summary: [
+            "A forest is a stock. Annual timber growth is a flow. Harvesting the annual increment may maintain timber volume while removing older trees that provide nesting sites.",
+            "",
+            "[Watch on YouTube - Natural resources — uses and management](https://www.youtube.com/watch?v=1kUE0BZtTRc)"
+          ],
+          terms: [
+            [
+              "Natural capital",
+              "Stocks of natural resources and ecosystems that provide benefits."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why is constant timber volume an incomplete measure of sustainability?",
+              a: "It can conceal falling species richness, declining soil quality or loss of old growth."
+            }
+          ],
+          tips: [
+            "Choose indicators that capture more than one ecosystem service."
+          ]
+        },
+        {
+          num: "7.2",
+          title: "Energy sources — uses and management",
+          summary: [
+            "Solar generation varies with daylight and cloud cover. Storage shifts supply across time, while grid connections allow regions to share power. Each option carries costs and material requirements.",
+            "",
+            "[Watch on YouTube - Energy sources — uses and management](https://www.youtube.com/watch?v=1kUE0BZtTRc)"
+          ],
+          terms: [
+            [
+              "Capacity factor",
+              "Actual energy output divided by maximum possible output over the same period."
+            ]
+          ],
+          questions: [
+            {
+              q: "A 10 MW plant delivers 60 MWh in 24 hours. Calculate its capacity factor.",
+              a: "Maximum output is 240 MWh. Actual output divided by maximum gives 25%."
+            }
+          ],
+          tips: [
+            "Use MW for power and MWh for energy."
+          ]
+        },
+        {
+          num: "7.3",
+          title: "Solid waste",
+          summary: [
+            "Preventing waste avoids extraction and manufacturing impacts. Recycling can reduce demand for virgin materials, but contamination lowers recovery and processing consumes energy.",
+            "",
+            "[Watch on YouTube - Solid waste](https://www.youtube.com/watch?v=_EF4LXLxquM)"
+          ],
+          terms: [
+            [
+              "Circular economy",
+              "An approach that keeps materials in use through durable design, repair, reuse and recovery."
+            ]
+          ],
+          questions: [
+            {
+              q: "How could a school evaluate reusable lunch boxes?",
+              a: "Compare production, washing, transport and disposal per meal. Measure how often each box is reused before loss or damage."
+            }
+          ],
+          tips: [
+            "Use the same functional unit for both options."
+          ]
+        }
+      ]
+    },
+    {
+      title: "Topic 8: Human populations and urban systems",
+      topics: [
+        {
+          num: "8.1",
+          title: "Human populations",
+          summary: [
+            "Population grows when births and immigration exceed deaths and emigration. A youthful population can keep growing after fertility falls because large cohorts enter reproductive age.",
+            "",
+            "[Watch on YouTube - Human populations](https://www.youtube.com/watch?v=E8dkWQVFAoA)"
+          ],
+          terms: [
+            [
+              "Natural increase",
+              "Birth rate minus death rate, excluding migration."
+            ]
+          ],
+          questions: [
+            {
+              q: "Births are 24, deaths 9 and net migration −3 per thousand annually. Estimate growth.",
+              a: "24 − 9 − 3 = 12 per thousand, or 1.2% annually."
+            }
+          ],
+          tips: [
+            "Check whether rates are per thousand or percentages."
+          ]
+        },
+        {
+          num: "8.2",
+          title: "Urban systems and urban planning",
+          summary: [
+            "Replacing wetlands with roads reduces infiltration and temporary water storage. Rain gardens slow runoff, street trees shade buildings and public transport can reduce car dependence if services are accessible.",
+            "",
+            "[Watch on YouTube - Urban systems and urban planning](https://www.youtube.com/watch?v=fKnAJCSGSdk)"
+          ],
+          terms: [
+            [
+              "Green infrastructure",
+              "A network of natural or planted spaces that provides ecosystem services."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why protect an existing wetland when a developer promises green roofs?",
+              a: "Roofs can retain rainfall but may lack the wetland’s storage capacity, habitat diversity and hydrological connections. Compare both during intense storms."
+            }
+          ],
+          tips: [
+            "Consider displacement and who can access the benefits."
+          ]
+        },
+        {
+          num: "8.3",
+          title: "Urban air pollution",
+          summary: [
+            "Delhi’s winter air can accumulate particles from traffic, combustion and regional sources when weak winds and stable air limit dispersion. Sunlight can also drive reactions involving nitrogen oxides and volatile organic compounds to form ground-level ozone.",
+            "",
+            "[Watch on YouTube - Urban air pollution](https://www.youtube.com/watch?v=e6rglsLy1Ys)"
+          ],
+          terms: [
+            [
+              "Temperature inversion",
+              "A layer where temperature increases with altitude, restricting vertical mixing."
+            ]
+          ],
+          questions: [
+            {
+              q: "Why can PM2.5 rise without an increase in emissions?",
+              a: "A shallower mixing layer concentrates pollutants in a smaller air volume. Weak winds also slow removal."
+            }
+          ],
+          tips: [
+            "Distinguish emissions from measured concentration."
+          ]
+        }
+      ]
+    },
+    {
+      title: "HL lenses",
+      topics: [
+        {
+          num: "HL.a",
+          title: "Environmental law",
           hl: true,
           summary: [
-            "Photon energy is hf. In the photoelectric effect, maximum electron kinetic energy equals photon energy minus the work function when emission occurs.",
+            "A regulator can require an environmental impact assessment before a wetland development. Conditions may include buffer zones and monitoring. Enforcement depends on inspection capacity, clear duties and meaningful penalties.",
             "",
-            "### Worked example",
-            "A 4.5 eV photon strikes a surface with work function 2.0 eV. Maximum kinetic energy is 2.5 eV.",
-            "",
-            "[YouTube - E.2 Quantum physics](https://www.youtube.com/watch?v=dp6678DXQkQ)"
+            "[Watch on YouTube - Environmental law](https://www.youtube.com/watch?v=lIUk1xBI-3M)"
           ],
           terms: [
             [
-              "Work function",
-              "Minimum energy needed to remove an electron from a material’s surface."
+              "Precautionary principle",
+              "Taking protective action where serious harm is plausible despite scientific uncertainty."
             ]
           ],
           questions: [
             {
-              q: "Photons of energy 4.5 eV strike a surface with work function 2.0 eV. Find the stopping potential magnitude. Would brighter light at the same frequency change it?",
-              a: "2.5 V stops the fastest electrons. Greater intensity can increase photocurrent but leaves maximum kinetic energy unchanged."
+              q: "Why might a legal discharge limit fail to improve water quality?",
+              a: "Infrequent inspections may miss releases, and multiple permitted sources can exceed the river’s combined capacity."
             }
           ],
           tips: [
-            "Below threshold frequency, increasing intensity alone cannot cause single-photon emission."
+            "Distinguish the legal rule from evidence of compliance."
           ]
         },
         {
-          num: "E.3",
-          title: "Radioactive decay",
+          num: "HL.b",
+          title: "Environmental economics",
+          hl: true,
           summary: [
-            "Individual decays are random. The activity of a large sample falls exponentially. Subtract background count rate before finding half-life.",
+            "A factory may ignore downstream water treatment costs. A charge per unit of pollution rewards firms for reducing emissions whenever abatement costs less than paying the charge.",
             "",
-            "### Worked example",
-            "A detector reads 420 counts/min with background 20. After two half-lives the net rate is 400/4 = 100 counts/min. The detector reads 120.",
-            "",
-            "[YouTube - E.3 Radioactive decay](https://www.youtube.com/watch?v=P_44sWTZoe8)"
+            "[Watch on YouTube - Environmental economics](https://www.youtube.com/watch?v=dHn_bNfbllA)"
           ],
           terms: [
             [
-              "Half-life",
-              "Time for the expected number of undecayed nuclei to halve."
+              "Negative externality",
+              "A cost imposed on third parties outside a market transaction."
             ]
           ],
           questions: [
             {
-              q: "A detector initially reads 420 counts/min including a constant background of 20 counts/min. How many half-lives pass before the reading reaches 70 counts/min?",
-              a: "Net rate = 70 − 20 = 50. The original 400 halves to 200, 100 and 50 in three half-lives."
+              q: "A firm pays ₹500 per tonne emitted. Cutting another tonne costs ₹350. What is the incentive?",
+              a: "Avoiding ₹500 at a cost of ₹350 saves ₹150. Further reductions depend on the next tonne’s cost."
             }
           ],
           tips: [
-            "Add background back only when asked for the detector reading."
+            "Evaluate monitoring costs and who ultimately pays."
           ]
         },
         {
-          num: "E.4",
-          title: "Fission",
+          num: "HL.c",
+          title: "Environmental ethics",
+          hl: true,
           summary: [
-            "A heavy nucleus splitting into more tightly bound fragments releases energy. The total rest mass falls and the energy released is Δmc². Released neutrons can cause further fissions.",
+            "An anthropocentric argument may protect a forest for drinking water and livelihoods. An ecocentric argument can defend the integrity of the ecological community even where direct human benefits are small.",
             "",
-            "### Worked example",
-            "A mass decrease of 0.20 u corresponds to 0.20 × 931.5 ≈ 186 MeV.",
-            "",
-            "[YouTube - E.4 Fission](https://www.youtube.com/watch?v=VABc7abyTzg)"
+            "[Watch on YouTube - Environmental ethics](https://www.youtube.com/watch?v=OhCbzevX9Dg)"
           ],
           terms: [
             [
-              "Binding energy",
-              "Energy needed to separate a nucleus into free nucleons."
+              "Intrinsic value",
+              "Worth attributed to something independently of its usefulness to people."
             ]
           ],
           questions: [
             {
-              q: "Convert 186 MeV into joules using 1 eV = 1.60 × 10⁻¹⁹ J.",
-              a: "186 × 10⁶ × 1.60 × 10⁻¹⁹ ≈ 2.98 × 10⁻¹¹ J."
+              q: "Can opposing ethical perspectives support the same policy?",
+              a: "Both may support forest protection for different reasons. Their priorities may diverge if a profitable development replaces the forest’s water services but destroys habitat."
             }
           ],
           tips: [
-            "Include all emitted particles when comparing masses."
-          ]
-        },
-        {
-          num: "E.5",
-          title: "Fusion and stars",
-          summary: [
-            "Fusion of light nuclei releases energy in main-sequence stars. Gravity pulls inward while a pressure gradient supports the star. Observed brightness decreases with distance according to b = L/(4πd²).",
-            "",
-            "### Worked example",
-            "Two stars have equal luminosity. The star three times farther away appears one ninth as bright.",
-            "",
-            "[YouTube - E.5 Fusion and stars](https://www.youtube.com/watch?v=L6zmrIFmHKo)"
-          ],
-          terms: [
-            [
-              "Luminosity",
-              "Total energy radiated per second by a star."
-            ]
-          ],
-          questions: [
-            {
-              q: "A second star is twice as far away but appears equally bright. Compare luminosities.",
-              a: "Its luminosity must be four times greater because the distance squared increases by four."
-            }
-          ],
-          tips: [
-            "Distinguish the star’s total power from the power received per square metre."
+            "State whose interests count and apply that principle to a decision."
           ]
         }
       ]

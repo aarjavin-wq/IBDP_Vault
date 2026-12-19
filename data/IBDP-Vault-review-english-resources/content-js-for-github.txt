@@ -1,0 +1,329 @@
+/*
+ * EDIT YOUR CONTENT HERE.
+ *
+ * Each subject has a list of topics. A topic with status: "ready" can contain:
+ *   summary: a short introductory paragraph
+ *   keyTerms: [{ term: "...", definition: "..." }]
+ *   notes: ["point one", "point two"]
+ *   questions: [{ question: "...", answer: "..." }]
+ *   examTip: "..."
+ *
+ * A topic with status: "planned" shows a friendly coming-soon screen.
+ * When a topic is complete, change its status to "ready" and add the fields above.
+ *
+ * Keep this website independent: write your own explanations, check information
+ * against your current syllabus, and do not repost copyrighted past papers.
+ */
+
+window.IB_COURSES = [
+  {
+    id: "history-hl",
+    name: "History",
+    level: "HL",
+    category: "Individuals & Societies",
+    short: "HIS",
+    color: "lavender",
+    description: "Build arguments, examine evidence and write stronger historical essays.",
+    topics: [
+      {
+        id: "working-with-sources",
+        title: "Working with historical sources",
+        status: "ready",
+        minutes: 7,
+        summary: "History involves interpreting evidence, not simply memorising events. A useful source analysis identifies what a source says, why it was produced and how far it helps answer a particular question.",
+        keyTerms: [
+          {term: "Origin", definition: "Who produced the source, when and in what circumstances."},
+          {term: "Purpose", definition: "Why the source was created and whom it was intended to reach."},
+          {term: "Perspective", definition: "The point of view from which the source presents events."}
+        ],
+        notes: [
+          "Begin by answering the question directly instead of retelling the source.",
+          "Consider the source's origin, purpose and content when evaluating its value and limitations.",
+          "Use precise contextual knowledge to support—not replace—your analysis."
+        ],
+        questions: [
+          {question: "Why can a biased source still be valuable to a historian?", answer: "It can reveal attitudes, priorities or motives of the person or group who produced it, even if some factual claims require corroboration."},
+          {question: "What is the difference between describing and evaluating a source?", answer: "Describing explains what it says; evaluating explains how useful or limited it is for a specific historical question."}
+        ],
+        examTip: "Always link your assessment of a source's value or limitation to the exact historical question."
+      },
+      {id: "authoritarian-states", title: "Authoritarian states: essay planning", status: "planned"},
+      {id: "twentieth-century-conflict", title: "20th-century conflict: revision outline", status: "planned"}
+    ]
+  },
+  {
+    id: "economics-hl",
+    name: "Economics",
+    level: "HL",
+    category: "Individuals & Societies",
+    short: "ECO",
+    color: "peach",
+    description: "Understand economic theory, diagrams and real-world evaluation.",
+    topics: [
+      {
+        id: "negative-externalities",
+        title: "Negative externalities of consumption",
+        status: "ready",
+        minutes: 8,
+        summary: "A negative externality of consumption occurs when consuming a good or service creates an external cost for third parties not reflected in the market price. The free market can therefore overallocate resources to that good.",
+        keyTerms: [
+          {term: "External cost", definition: "A cost imposed on a third party not directly involved in an economic activity."},
+          {term: "Market failure", definition: "A situation in which the free market fails to allocate resources efficiently."},
+          {term: "Merit/demerit goods", definition: "Goods regarded as beneficial or harmful to consumers or society; this is a different classification from externalities."}
+        ],
+        notes: [
+          "For a negative consumption externality, marginal social benefit (MSB) is below marginal private benefit (MPB).",
+          "The market quantity exceeds the socially optimal quantity, creating a welfare loss.",
+          "Possible responses include indirect taxes, regulation and information campaigns. Their effectiveness depends on the market and the policy design."
+        ],
+        questions: [
+          {question: "Why is market output greater than the socially optimal output?", answer: "Consumers consider their private benefits but not the external costs imposed on third parties, so demand overstates social benefit."},
+          {question: "Give one limitation of an indirect tax used to correct this market failure.", answer: "Governments may struggle to estimate the size of the external cost, so the chosen tax may not achieve the social optimum."}
+        ],
+        examTip: "Define the market failure, explain your diagram carefully, and evaluate at least one limitation of the proposed policy."
+      },
+      {id: "tariffs-and-trade", title: "Tariffs and international trade", status: "planned"},
+      {id: "macroeconomic-policy", title: "Macroeconomic policy: revision outline", status: "planned"}
+    ]
+  },
+  {
+    id: "ess-hl",
+    name: "Environmental Systems and Societies",
+    level: "HL",
+    category: "Sciences",
+    short: "ESS",
+    color: "mint",
+    description: "Explore the relationship between ecosystems, people and sustainability.",
+    topics: [
+      {id: "systems-and-models", title: "Systems and models", status: "planned"},
+      {id: "acid-deposition", title: "Acid deposition", status: "planned"},
+      {id: "biodiversity", title: "Biodiversity and conservation", status: "planned"}
+    ]
+  },
+  {
+    id: "math-aa-hl",
+    name: "Mathematics: Analysis and Approaches",
+    level: "HL",
+    category: "Mathematics & Computing",
+    short: "MTH",
+    color: "sky",
+    description: "Work through mathematical concepts with clear steps and practice.",
+    topics: [
+      {id: "functions", title: "Functions and graphs", status: "planned"},
+      {id: "calculus", title: "Calculus", status: "planned"},
+      {id: "statistics", title: "Statistics and probability", status: "planned"}
+    ]
+  },
+  {
+    id: "computer-science-hl",
+    name: "Computer Science",
+    level: "HL",
+    category: "Mathematics & Computing",
+    short: "CS",
+    color: "lilac",
+    description: "Review computational thinking, algorithms and programming ideas.",
+    topics: [
+      {id: "algorithms", title: "Algorithm design", status: "planned"},
+      {id: "programming", title: "Programming foundations", status: "planned"}
+    ]
+  },
+  {
+    id: "physics-hl",
+    name: "Physics",
+    level: "HL",
+    category: "Sciences",
+    short: "PHY",
+    color: "lemon",
+    description: "Connect core ideas, formulae and worked problem-solving methods.",
+    topics: [
+      {id: "measurement", title: "Measurements and uncertainties", status: "planned"},
+      {id: "motion", title: "Motion and mechanics", status: "planned"}
+    ]
+  },
+  {
+    id: "english-lit-sl",
+    name: "English A: Literature",
+    level: "SL",
+    category: "Languages & Literature",
+    short: "LIT",
+    color: "rose",
+    description: "Develop close-reading, literary analysis and comparison skills.",
+    topics: [
+      {id: "close-reading", title: "Close reading and literary devices", status: "planned"},
+      {id: "comparative-writing", title: "Comparative essay structure", status: "planned"}
+    ]
+  },
+  {
+    id: "english-langlit",
+    name: "English A: Language and Literature",
+    level: "HL / SL",
+    category: "Languages & Literature",
+    short: "L&L",
+    color: "blue",
+    description: "Study how language, text types and context create meaning.",
+    topics: [
+      {
+        "id": "textual-analysis",
+        "title": "Textual analysis",
+        "status": "ready",
+        "minutes": 6,
+        "summary": "A student paper calls a new school gate ‘our welcome mat’. A week later it calls the same gate ‘a checkpoint’. Both descriptions refer to the same object. The change in metaphor tells us how the paper wants readers to judge the school’s security policy.",
+        "keyTerms": [
+          {
+            "term": "Connotation",
+            "definition": "An association a word carries beyond its literal meaning."
+          },
+          {
+            "term": "Framing",
+            "definition": "The way a text selects and presents details to suggest a particular interpretation."
+          },
+          {
+            "term": "Juxtaposition",
+            "definition": "Placing elements close together so readers notice a relationship or contrast."
+          }
+        ],
+        "notes": [
+          "‘Our’ gives readers a shared stake in the entrance. A welcome mat belongs at a home, so the phrase presents school as a place where students belong.",
+          "‘Checkpoint’ evokes inspection. If the article pairs it with a photograph of a long queue, the image gives readers a concrete cost of the policy.",
+          "Consider a competing reading. A parent concerned about safety might find a checkpoint reassuring. Look at the headline and caption to decide which reading the article favours.",
+          "YouTube - IB English Guys - Improving Our Academic Writing (https://www.youtube.com/watch?v=Etl2RKKSYAA). Use the writing advice to improve one paragraph on the gate metaphor."
+        ],
+        "questions": [
+          {
+            "question": "What changes if the headline reads ‘Their checkpoint’ instead of ‘Our gate’?",
+            "answer": "‘Their’ separates the people controlling entry from the students waiting outside. ‘Checkpoint’ makes the power to admit or exclude central to the description."
+          },
+          {
+            "question": "A caption reads ‘Seven minutes late, before the day begins’. How does it frame the queue?",
+            "answer": "The precise delay makes the cost measurable. The final phrase implies that the school itself may be making punctuality difficult."
+          }
+        ],
+        "examTip": "Try replacing one significant word with a neutral alternative. Explain what disappears in the rewrite and connect that difference to the guiding question.",
+        "videos": [
+          {
+            "title": "IB English Guys - Improving Our Academic Writing",
+            "url": "https://www.youtube.com/watch?v=Etl2RKKSYAA",
+            "task": "Use the writing advice to improve one paragraph on the gate metaphor."
+          }
+        ]
+      },
+      {
+        "id": "audience-and-purpose",
+        "title": "Audience, purpose and context",
+        "status": "ready",
+        "minutes": 6,
+        "summary": "Imagine a library announcing extended hours during exams. A poster says ‘Still revising? We’re open till ten.’ A funding appeal says ‘Help us keep the lights on for 300 students.’ The same service becomes a practical offer in one text and a case for donations in the other.",
+        "keyTerms": [
+          {
+            "term": "Implied audience",
+            "definition": "The reader suggested by the wording, design and assumptions of a text."
+          },
+          {
+            "term": "Purpose",
+            "definition": "The response the creator seeks, such as a change in attitude or an action."
+          },
+          {
+            "term": "Context",
+            "definition": "The circumstances in which a text is produced and encountered."
+          }
+        ],
+        "notes": [
+          "‘Still’ recognises that revision has already taken time. The short answer immediately supplies information a tired student can use.",
+          "‘Help us’ invites the reader into a collective effort. The figure of 300 gives potential donors a way to imagine the reach of their contribution.",
+          "Placement matters. At a library exit, the poster may persuade students to stay. In an email sent at breakfast, the same words may help them plan their evening.",
+          "YouTube - The Rhetorical Situation Explained (https://www.youtube.com/watch?v=3k3czwznR7M). Identify the speaker, occasion and intended response in each library message."
+        ],
+        "questions": [
+          {
+            "question": "Which words suggest that the appeal addresses someone other than the student revising?",
+            "answer": "‘For 300 students’ presents students as beneficiaries, while ‘Help us’ addresses someone able to contribute. A student donor remains possible."
+          },
+          {
+            "question": "How would ‘Only £5 keeps a desk lit tonight’ change the appeal?",
+            "answer": "‘Only’ presents the cost as manageable, the desk makes the benefit tangible and ‘tonight’ adds urgency. The wording assumes £5 is affordable for the reader."
+          }
+        ],
+        "examTip": "Support an audience inference with two details. If the text gives no evidence of age or income, describe the reader by their situation or interests.",
+        "videos": [
+          {
+            "title": "The Rhetorical Situation Explained",
+            "url": "https://www.youtube.com/watch?v=3k3czwznR7M",
+            "task": "Identify the speaker, occasion and intended response in each library message."
+          }
+        ]
+      },
+      {
+        "id": "websites-and-social-media-posts",
+        "title": "Websites and social media posts",
+        "status": "ready",
+        "minutes": 6,
+        "summary": "A beach clean-up homepage puts a bright ‘Join Saturday’s clean-up’ button over a photograph of a crowded shore. Its social post opens with an image of a single bottle and the caption ‘Still here after your summer holiday?’ Compare how each format turns a visitor into a possible volunteer.",
+        "keyTerms": [
+          {
+            "term": "Visual hierarchy",
+            "definition": "The relative prominence of elements created by size, position, contrast and spacing."
+          },
+          {
+            "term": "Call to action",
+            "definition": "A prompt directing the reader towards a specific next step."
+          },
+          {
+            "term": "Affordance",
+            "definition": "An action a design makes possible, such as sharing a post or opening a sign-up form."
+          }
+        ],
+        "notes": [
+          "On the homepage, the group photograph suggests that volunteers will have company. The contrasting button gives an interested visitor an immediate way to join.",
+          "In the post, ‘your’ connects a lasting piece of rubbish to a short personal holiday. The question can invite responsibility, though some readers may find it accusatory.",
+          "Check the next step. A share icon lets readers circulate the campaign without attending. A registration form asks for a greater commitment.",
+          "When analysing a screenshot, distinguish visible features from predictions. A prominent button suggests a preferred action. Its colour alone cannot establish how many people clicked.",
+          "YouTube - Visual Hierarchy (https://www.youtube.com/watch?v=8OTbyWndY9M). Sketch the homepage twice, changing the size of the button. Compare what draws your eye first."
+        ],
+        "questions": [
+          {
+            "question": "What changes if the button reads ‘Learn more’?",
+            "answer": "It offers information before commitment. This may appeal to uncertain visitors, but it also makes the invitation to volunteer less explicit."
+          },
+          {
+            "question": "Why might the campaign crop the group photograph to show one gloved hand holding a bottle?",
+            "answer": "The close-up makes the task concrete and echoes the post. It loses the wider photograph’s suggestion of companionship."
+          }
+        ],
+        "examTip": "Trace one plausible reading path from the first visual detail to the final prompt. Explain how the caption changes the meaning of the image.",
+        "videos": [
+          {
+            "title": "Visual Hierarchy",
+            "url": "https://www.youtube.com/watch?v=8OTbyWndY9M",
+            "task": "Sketch the homepage twice, changing the size of the button. Compare what draws your eye first."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "spanish-b-sl",
+    name: "Spanish B",
+    level: "SL",
+    category: "Languages & Literature",
+    short: "ESP",
+    color: "coral",
+    description: "Strengthen Spanish vocabulary, speaking and writing practice.",
+    topics: [
+      {id: "themes", title: "Themes and vocabulary", status: "planned"},
+      {id: "speaking", title: "Oral practice and picture descriptions", status: "planned"}
+    ]
+  },
+  {
+    id: "spanish-ab-initio",
+    name: "Spanish ab initio",
+    level: "SL",
+    category: "Languages & Literature",
+    short: "SPA",
+    color: "orange",
+    description: "Build everyday Spanish skills from the fundamentals.",
+    topics: [
+      {id: "everyday-language", title: "Everyday language", status: "planned"},
+      {id: "basic-grammar", title: "Grammar foundations", status: "planned"}
+    ]
+  }
+];

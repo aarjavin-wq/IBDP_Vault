@@ -306,7 +306,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find its volume and total surface area.",
+              q: "A closed cuboid measures 3 cm by 4 cm by 12 cm. Find its volume and total surface area.",
               a: "Volume = 3 × 4 × 12 = 144 cm³. Area = 2(12 + 36 + 48) = 192 cm²."
             }
           ],
@@ -332,7 +332,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the area of this triangle.",
+              q: "Two sides of a triangle measure 5 and 7 units. Their included angle is 60°. Find the exact area.",
               a: "Area = ½ × 5 × 7 × sin 60° = 35√3/4 square units."
             }
           ],
@@ -358,7 +358,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the sector perimeter and area.",
+              q: "A circular sector has radius 6 cm and angle 120°. Find its perimeter and area in terms of π.",
               a: "Perimeter includes two radii, giving 12 + 4π cm. Area = ½ × 36 × 2π/3 = 12π cm²."
             }
           ],
@@ -475,7 +475,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Are 28 and 31 upper outliers under this rule?",
+              q: "Q1 = 8 and Q3 = 16. Using the 1.5 × IQR rule, decide whether 28 and 31 are upper outliers.",
               a: "Only 31 exceeds 28. A value equal to the fence is inside it."
             }
           ],
@@ -501,7 +501,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "The data cover x from 2 to 10. Why question a prediction at 40?",
+              q: "A regression uses data from x = 2 to x = 10. Why question its prediction at x = 40?",
               a: "The relationship may change outside the observed interval. A high correlation within the sample cannot validate that extension."
             }
           ],
@@ -527,7 +527,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find P(A given B). Are the events mutually exclusive?",
+              q: "P(A) = 0.6, P(B) = 0.5 and P(A ∩ B) = 0.3. Find P(A given B). Are A and B mutually exclusive?",
               a: "0.3/0.5 = 0.6. They can occur together because the overlap is positive."
             }
           ],
@@ -553,7 +553,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Calculate the probability of at least one success.",
+              q: "Five independent trials each have success probability 0.4. Calculate the probability of at least one success.",
               a: "The probability of zero is 0.6⁵. Its complement is 1 − 0.6⁵ = 0.92224."
             }
           ],
@@ -579,7 +579,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Find the 90th percentile for this distribution.",
+              q: "Scores are normally distributed with mean 70 and standard deviation 8. Find the 90th percentile.",
               a: "The lower-tail probability 0.90 gives z ≈ 1.2816. The score is 70 + 8 × 1.2816 ≈ 80.3."
             }
           ],
@@ -746,7 +746,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "How far does the particle travel in those 5 seconds?",
+              q: "A particle has velocity v(t) = 2t − 4 m/s, where t is in seconds. How far does it travel from t = 0 to t = 5?",
               a: "The first interval gives −4 m displacement and the second gives 9 m. Distance = 4 + 9 = 13 m."
             }
           ],

@@ -49,7 +49,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why might the PPC become steeper as shelf output rises along the horizontal axis?",
+              q: "A workshop produces desks and shelves. Why might its PPC become steeper as shelf output increases along the horizontal axis?",
               a: "Workers best suited to shelves switch first. Later switches draw skilled desk makers away from desks, so each additional shelf costs more desks."
             },
             {
@@ -95,7 +95,7 @@ IBV.add({
               a: "It remains positive because sales data can test it. A false prediction can still be a positive statement."
             },
             {
-              q: "Why compare attendance changes instead of just comparing attendance levels?",
+              q: "One cinema cuts ticket prices when a blockbuster opens. Another keeps prices unchanged. Why compare changes in attendance at both cinemas instead of just attendance levels?",
               a: "One cinema may always attract larger crowds. Comparing changes accounts for stable differences, although new local events could still distort the comparison."
             }
           ],
@@ -214,11 +214,11 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Using the equations above, calculate the imbalance at ₹20.",
+              q: "Daily quantities are Qd = 100 − 2P and Qs = 10 + P, with P in rupees. At ₹20, calculate the size and type of market imbalance.",
               a: "Qd = 60 and Qs = 30. The shortage is 30 units per day."
             },
             {
-              q: "Demand changes to Qd = 115 − 2P. Calculate the new equilibrium.",
+              q: "After demand increases, Qd = 115 − 2P and Qs = 10 + P. Calculate equilibrium price in rupees and daily quantity.",
               a: "115 − 2P = 10 + P gives P = ₹35 and Q = 45 units per day. The price rises by ₹5 and daily sales rise by 5 units."
             }
           ],
@@ -273,14 +273,14 @@ IBV.add({
           ],
           questions: [
             {
-              q: "The price of a coffee rises from $4 to $5 and quantity demanded falls from 200 to 170 cups a day. Calculate the PED and state whether demand is elastic or inelastic.",
+              q: "The price of a coffee rises from USD 4 to USD 5 and quantity demanded falls from 200 to 170 cups a day. Calculate the PED and state whether demand is elastic or inelastic.",
               marks: 2,
               a: [
                 "So, %ΔQd = (170 − 200) / 200 × 100 = −15%",
                 "Then, %ΔP = (5 − 4) / 4 × 100 = 25%",
                 "Therefore, PED = −15 / 25 = **−0.6** → demand is **price inelastic** (|PED| < 1).",
                 "",
-                "Check: TR rises from $800 to $850, as expected for inelastic demand."
+                "Check: TR rises from USD 800 to USD 850, as expected for inelastic demand."
               ]
             },
             {
@@ -380,7 +380,7 @@ IBV.add({
         {
           num: "4.5", title: "Exchange rates",
           summary: [
-            "An **exchange rate** is the value of one currency in terms of another (e.g. US$1 = ₹85).",
+            "An **exchange rate** is the value of one currency in terms of another (e.g. USD 1 = ₹85).",
             "",
             "### Floating exchange rates",
             "Set by the demand for and supply of the currency on the foreign exchange market.",
@@ -411,7 +411,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "The exchange rate moves from US$1 = ₹80 to US$1 = ₹85. Calculate the change in the rupee price of a US product costing $100, and state whether the rupee has appreciated or depreciated.",
+              q: "The exchange rate moves from USD 1 = ₹80 to USD 1 = ₹85. Calculate the change in the rupee price of a US product costing USD 100, and state whether the rupee has appreciated or depreciated.",
               marks: 2,
               a: [
                 "So, before: 100 × 80 = ₹8,000",
@@ -421,7 +421,7 @@ IBV.add({
             }
           ],
           tips: [
-            "On exchange-rate diagrams the vertical axis is the price of the currency in terms of the *other* currency (e.g. $ per ₹) — label it carefully.",
+            "On exchange-rate diagrams the vertical axis is the price of the currency in terms of the *other* currency (e.g. USD per ₹) — label it carefully.",
             "When converting, ask yourself: should the answer be bigger or smaller? That catches multiply/divide mix-ups."
           ]
         },

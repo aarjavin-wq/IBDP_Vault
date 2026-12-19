@@ -185,7 +185,7 @@
         box.hidden = false;
         box.innerHTML = hits.length ? hits.map(function (h) {
           return '<a href="subject.html?s=' + h.s.id + '#' + encodeURIComponent(h.t.id) + '">' +
-            esc((h.t.id ? h.t.id + " " : "") + h.t.title) + '<small>' + esc(h.s.name + " " + h.s.level) +
+            esc((h.t.num ? h.t.num + " " : "") + h.t.title) + '<small>' + esc(h.s.name + " " + h.s.level) +
             (hasContent(h.t) ? "" : " · notes coming soon") + '</small></a>';
         }).join("") : '<div class="empty">No matches. Try a key term, e.g. "elasticity" or "succession".</div>';
       });

@@ -2,7 +2,7 @@ IBV.add({
   id: "spanish-abinitio",
   syllabus: "Language ab initio guide for first assessment 2020",
   intro: [
-    "Spanish ab initio is for beginners. It uses the same five themes as Language B, each with four **prescribed topics**. Includes AI-assisted practice."
+    "Spanish ab initio is for beginners. It uses the same five themes as Language B, each with four **prescribed topics**."
   ],
   assessment: [
     ["Paper 1", "1 h · productive skills — two written tasks, each chosen from a choice of three", "25%"],

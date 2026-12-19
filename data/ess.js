@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "ESS is an interdisciplinary course (Group 3 and Group 4). From 2026 it is offered at **HL**: HL students study the same eight topics in more depth plus three **HL lenses** — environmental law, environmental economics and environmental ethics.",
     "",
-    "Includes AI-assisted revision notes and original practice questions. Videos are supplementary resources."
+    "Videos are supplementary resources."
   ],
   assessment: [
     [

@@ -7,7 +7,7 @@ IBV.add({
   assessment: [
     ["Paper 1 (SL)", "1 h 15 · guided analysis of one unseen non-literary text (choice of two) — 20 marks", "35%"],
     ["Paper 1 (HL)", "2 h 15 · guided analysis of both unseen non-literary texts — 40 marks", "35%"],
-    ["Paper 2", "1 h 45 · comparative essay on two literary works studied — 30 marks", "SL 35% · HL 25%"],
+    ["Paper 2", "1 h 45 · comparative essay on two literary works studied — 25 marks", "SL 35% · HL 25%"],
     ["Individual oral", "15 min (10 + 5) on a global issue using one literary work and one body of work (non-literary) — 40 marks", "SL 30% · HL 20%"],
     ["HL essay", "1,200–1,500 word essay on a line of inquiry (HL only) — 20 marks", "HL 20%"]
   ],
@@ -26,7 +26,7 @@ IBV.add({
             "Consider a competing reading. A parent concerned about safety might find a checkpoint reassuring. Look at the headline and caption to decide which reading the article favours.",
             "[Watch on YouTube - IB English Guys - Improving Our Academic Writing](https://www.youtube.com/watch?v=Etl2RKKSYAA)",
             "Use the writing advice to improve one paragraph on the gate metaphor.",
-            "AI-assisted study notes. Examples are fictional."
+            "Examples are fictional."
           ].join("\n\n"),
           terms: [
             ["Connotation", "An association a word carries beyond its literal meaning."],
@@ -35,11 +35,11 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What changes if the headline reads ‘Their checkpoint’ instead of ‘Our gate’?",
+              q: "A school newspaper reports on a new entrance gate. What changes if the headline reads ‘Their checkpoint’ instead of ‘Our gate’?",
               a: "‘Their’ separates the people controlling entry from the students waiting outside. ‘Checkpoint’ makes the power to admit or exclude central to the description."
             },
             {
-              q: "A caption reads ‘Seven minutes late, before the day begins’. How does it frame the queue?",
+              q: "A school newspaper shows pupils queuing at a new security gate. The caption reads ‘Seven minutes late, before the day begins’. How does it frame the queue?",
               a: "The precise delay makes the cost measurable. The final phrase implies that the school itself may be making punctuality difficult."
             }
           ],
@@ -65,7 +65,7 @@ IBV.add({
             "Placement matters. At a library exit, the poster may persuade students to stay. In an email sent at breakfast, the same words may help them plan their evening.",
             "[Watch on YouTube - The Rhetorical Situation Explained](https://www.youtube.com/watch?v=3k3czwznR7M)",
             "Identify the speaker, occasion and intended response in each library message.",
-            "AI-assisted study notes. Examples are fictional."
+            "Examples are fictional."
           ].join("\n\n"),
           terms: [
             ["Implied audience", "The reader suggested by the wording, design and assumptions of a text."],
@@ -74,11 +74,11 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Which words suggest that the appeal addresses someone other than the student revising?",
+              q: "A library advertises extended opening hours with ‘Help us keep the lights on for 300 students.’ Which words suggest an audience beyond the students revising there?",
               a: "‘For 300 students’ presents students as beneficiaries, while ‘Help us’ addresses someone able to contribute. A student donor remains possible."
             },
             {
-              q: "How would ‘Only £5 keeps a desk lit tonight’ change the appeal?",
+              q: "A library asks donors to ‘Help us keep the lights on for 300 students.’ How would adding ‘Only £5 keeps a desk lit tonight’ change the appeal?",
               a: "‘Only’ presents the cost as manageable, the desk makes the benefit tangible and ‘tonight’ adds urgency. The wording assumes £5 is affordable for the reader."
             }
           ],
@@ -95,7 +95,7 @@ IBV.add({
             "A concession such as ‘A second counter costs money’ gives the opposing view space. A rebuttal such as ‘Yet the unused breakfast counter already has equipment’ challenges part of that objection. Staffing costs remain unanswered.",
             "[Watch on YouTube - The Rhetorical Situation Explained](https://www.youtube.com/watch?v=3k3czwznR7M)",
             "Compare who speaks and who is asked to act in the two openings.",
-            "AI-assisted study notes. Examples are fictional."
+            "Examples are fictional."
           ].join("\n\n"),
           terms: [
             ["Editorial", "An article expressing a publication’s position, often unsigned."],
@@ -103,7 +103,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Who might ‘we’ include in the editorial?",
+              q: "An unsigned school editorial argues for a second lunch counter and opens with ‘We owe every pupil time to eat.’ Who might ‘we’ include?",
               a: "It could mean the editorial board or invite the school community to share responsibility. Look for a signature and later references to pupils or staff."
             }
           ],
@@ -125,7 +125,7 @@ IBV.add({
             "When analysing a screenshot, distinguish visible features from predictions. A prominent button suggests a preferred action. Its colour alone cannot establish how many people clicked.",
             "[Watch on YouTube - Visual Hierarchy](https://www.youtube.com/watch?v=8OTbyWndY9M)",
             "Sketch the homepage twice, changing the size of the button. Compare what draws your eye first.",
-            "AI-assisted study notes. Examples are fictional."
+            "Examples are fictional."
           ].join("\n\n"),
           terms: [
             ["Visual hierarchy", "The relative prominence of elements created by size, position, contrast and spacing."],
@@ -134,11 +134,11 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What changes if the button reads ‘Learn more’?",
+              q: "A beach clean-up website has a button reading ‘Join Saturday’s clean-up’. How would replacing it with ‘Learn more’ affect visitors’ next step?",
               a: "It offers information before commitment. This may appeal to uncertain visitors, but it also makes the invitation to volunteer less explicit."
             },
             {
-              q: "Why might the campaign crop the group photograph to show one gloved hand holding a bottle?",
+              q: "A beach clean-up campaign shows a group of volunteers on its website. What might it gain and lose by cropping the image to one gloved hand holding a bottle for social media?",
               a: "The close-up makes the task concrete and echoes the post. It loses the wider photograph’s suggestion of companionship."
             }
           ],

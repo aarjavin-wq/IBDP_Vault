@@ -35,7 +35,7 @@ IBV.add({
             "",
             "[Watch on YouTube - Intro to Economics](https://www.youtube.com/watch?v=3ez10ADR_gM)",
             "",
-            "AI-assisted notes. Examples are illustrative."
+            "Examples are illustrative."
           ],
           terms: [
             [
@@ -73,7 +73,7 @@ IBV.add({
             "",
             "[Watch on YouTube - Positive and Normative Statements](https://www.youtube.com/watch?v=OkIr3Mfx-o0)",
             "",
-            "AI-assisted notes. Examples are illustrative."
+            "Examples are illustrative."
           ],
           terms: [
             [
@@ -120,7 +120,7 @@ IBV.add({
             "",
             "[Watch on YouTube - Supply and Demand](https://www.youtube.com/watch?v=g9aDizJpd_s)",
             "",
-            "AI-assisted notes. Examples are illustrative."
+            "Examples are illustrative."
           ],
           terms: [
             [
@@ -162,7 +162,7 @@ IBV.add({
             "",
             "[Watch on YouTube - Supply and Demand](https://www.youtube.com/watch?v=g9aDizJpd_s)",
             "",
-            "AI-assisted notes. Examples are illustrative."
+            "Examples are illustrative."
           ],
           terms: [
             [
@@ -200,7 +200,7 @@ IBV.add({
             "",
             "[Watch on YouTube - Supply and Demand](https://www.youtube.com/watch?v=g9aDizJpd_s)",
             "",
-            "AI-assisted notes. Examples are illustrative."
+            "Examples are illustrative."
           ],
           terms: [
             [

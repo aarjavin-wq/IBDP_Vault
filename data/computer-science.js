@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "The new Computer Science course has two themes: **A. Concepts of computer science** and **B. Computational thinking and problem-solving**. Paper 1 includes questions on the pre-released case study.",
     "",
-    "AI-assisted revision notes. Programming examples use Python."
+    "Programming examples use Python."
   ],
   assessment: [
     [
@@ -101,7 +101,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why use separate opening and closing thresholds?",
+              q: "A greenhouse opens its vent above 26°C and closes it below 24°C. Why use separate thresholds?",
               a: "Opening at 26°C and closing below 24°C prevents tiny temperature fluctuations from repeatedly switching the vent."
             }
           ],
@@ -215,7 +215,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why might the actual transfer take longer?",
+              q: "An 8 MB file should take 4 seconds over a 16 Mb/s link using decimal units. Why might the actual transfer take longer?",
               a: "Protocol overhead, competing traffic and retransmissions can reduce useful throughput."
             }
           ],
@@ -301,7 +301,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "How could you record every revision instead?",
+              q: "Progress(studentID, topicID, revisedOn) uses the two IDs as a composite key. How could you change the design to record every revision of a topic by a student?",
               a: "Give each revision event its own ID and store both foreign keys and a timestamp. The same student and topic can then appear repeatedly."
             }
           ],
@@ -328,7 +328,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Count the topics for subject 3.",
+              q: "Write an SQL query to count rows in the Topic table where subjectID equals 3.",
               a: "SELECT COUNT(*) FROM Topic WHERE subjectID = 3;"
             }
           ],
@@ -416,7 +416,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Using the same scale, what happens to a test value of 60?",
+              q: "Training values range from 10 to 50. Apply min–max scaling to a test value of 60 using the training range.",
               a: "It maps to 50/40 = 1.25. A new value can exceed the original range. Keep the training scale fixed."
             }
           ],
@@ -470,7 +470,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "How could the team check and address this?",
+              q: "A speech tool may reject correct answers more often for speakers with certain accents. How could the team check and address this?",
               a: "Compare false rejection rates on representative samples, broaden training coverage and offer human review for disputed results."
             }
           ],
@@ -502,7 +502,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Give two useful tests for the search feature.",
+              q: "A revision site searches topic titles regardless of capitalisation and clears results for empty queries. Give two tests and their expected results.",
               a: "An empty query should clear the result list. A mixed-case query such as WaVeS should match Waves if search is case-insensitive."
             }
           ],
@@ -588,7 +588,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What total results if you add only values where i % 2 == 0?",
+              q: "A Python loop starts with total = 0 and runs through range(1, 5). It adds i to total only when i % 2 == 0. What is the final total?",
               a: "The qualifying values are 2 and 4, giving 6."
             }
           ],
@@ -702,7 +702,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why call check on each question instead of testing its type in Quiz?",
+              q: "A Quiz contains multiple-choice and numeric questions. Each class implements check(answer). Why call that method instead of testing the question type inside Quiz?",
               a: "Each class handles its own marking rule. Adding a new question type can leave the quiz loop unchanged."
             }
           ],

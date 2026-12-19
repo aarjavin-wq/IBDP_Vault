@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "Mathematics: Analysis and Approaches has five topics. HL students study all SL content plus additional higher level (AHL) content, marked **HL** below.",
     "",
-    "The assessment table below applies to HL. The shared topics include AI-assisted revision notes."
+    "The assessment table below applies to HL."
   ],
   assessment: [
     [

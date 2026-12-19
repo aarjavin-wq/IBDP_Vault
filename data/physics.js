@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "Physics is organised into five themes (A–E). Subtopics marked **HL** are additional higher level content. Use the IB **data booklet** in the exam — know what's in it and what isn't.",
     "",
-    "AI-assisted revision notes and original practice questions. Videos are supplementary."
+    "Videos are supplementary."
   ],
   assessment: [
     [

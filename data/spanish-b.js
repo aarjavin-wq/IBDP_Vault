@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "Spanish B is organised around five **themes**: Identities, Experiences, Human ingenuity, Social organization and Sharing the planet. The topics listed under each theme are the IB's recommended topics.",
     "",
-    "AI-assisted practice. Model answers are short examples for revision. Expand them for a full Paper 1 response."
+    "Model answers are short examples for revision. Expand them for a full Paper 1 response."
   ],
   assessment: [
     [

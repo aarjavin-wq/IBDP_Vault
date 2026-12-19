@@ -2,7 +2,7 @@ IBV.add({
   id: "history",
   syllabus: "Guide for first assessment 2017",
   intro: [
-    "For students sitting exams in 2027. Grade 11 students sitting exams from May 2028 should use the revised History guide. This page covers selected topics only. AI-assisted revision notes include **Paper 1** The move to global war, **Paper 2** Authoritarian states, and **Paper 3** History of Asia and Oceania (South Asia focus)."
+    "For students sitting exams in 2027. Grade 11 students sitting exams from May 2028 should use the revised History guide. This page covers selected topics only. Topics include **Paper 1** The move to global war, **Paper 2** Authoritarian states, and **Paper 3** History of Asia and Oceania (South Asia focus)."
   ],
   assessment: [
     ["Paper 1", "1 h · source-based, prescribed subject (4 questions, 24 marks)", "20%"],

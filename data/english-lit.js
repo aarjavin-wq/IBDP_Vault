@@ -4,7 +4,7 @@ IBV.add({
   intro: [
     "English A: Literature is organised around three **areas of exploration** — Readers, writers and texts; Time and space; Intertextuality: connecting texts — and seven **concepts**: identity, culture, creativity, communication, perspective, transformation and representation.",
     "",
-    "Includes AI-assisted revision notes. The Paper 2 criteria below apply from 2026."
+    "The Paper 2 criteria below apply from 2026."
   ],
   assessment: [
     [
@@ -65,7 +65,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What would change if the poet replaced “By dusk” with “At six”?",
+              q: "Read these two lines: “I laid a place for you. / By dusk I put the fork away.” What would change if the poet replaced “By dusk” with “At six”?",
               a: "Dusk lets fading light suggest a gradual loss of hope. Six gives the wait a precise deadline and might suggest the speaker has a rule for when to give up."
             }
           ]
@@ -103,7 +103,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "What makes the banquet and courtroom useful to compare?",
+              q: "How do the banquet in Macbeth and Proctor’s courtroom testimony in The Crucible expose private guilt in public?",
               a: "Both scenes put credibility on trial. Macbeth loses control of his royal performance. Proctor tries to gain credibility by sacrificing his good name, only for Elizabeth’s attempt to protect him to weaken his case."
             }
           ]
@@ -135,7 +135,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "How could you link the two extracts without losing their differences?",
+              q: "Compare Marji explaining her clothes in the Kim Wilde chapter of Persepolis with the statue’s response to the sculptor in Pygmalion’s Bride. How does social pressure shape each character’s self-expression?",
               a: "Marji improvises a story under public scrutiny. Duffy’s speaker controls what her pursuer can read from her body. Each manages another person’s interpretation under pressure, using a different form of performance."
             }
           ]
@@ -189,7 +189,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why does the court want more than a spoken confession?",
+              q: "In The Crucible, why does the court want Proctor’s signed confession rather than a spoken admission?",
               a: "A public document can circulate after Proctor leaves. It would make a respected dissenter appear to endorse the trials, giving the court a political reason to demand his signature."
             }
           ],
@@ -215,7 +215,7 @@ IBV.add({
           ],
           questions: [
             {
-              q: "Why end the confrontation sequence with Marji listening to music at home?",
+              q: "In the Kim Wilde chapter of Persepolis, why follow Marji’s confrontation with the women policing her clothes with a scene of her listening to music at home?",
               a: "Moving from the street to a private room changes what Marji can do with her body. Her enjoyment survives the encounter, but the change of setting reveals the limits on where she can express it."
             }
           ],

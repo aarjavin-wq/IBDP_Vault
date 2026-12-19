@@ -2,7 +2,7 @@ IBV.add({
   id: "history",
   syllabus: "Guide for first assessment 2017",
   intro: [
-    "History HL has three exam papers plus the internal assessment. The topics below are the ones studied at our school: **Paper 1** The move to global war, **Paper 2** Authoritarian states, and **Paper 3** History of Asia and Oceania (South Asia focus)."
+    "For students sitting exams in 2027. Grade 11 students sitting exams from May 2028 should use the revised History guide. This page covers selected topics only. AI-assisted revision notes include **Paper 1** The move to global war, **Paper 2** Authoritarian states, and **Paper 3** History of Asia and Oceania (South Asia focus)."
   ],
   assessment: [
     ["Paper 1", "1 h · source-based, prescribed subject (4 questions, 24 marks)", "20%"],
@@ -10,12 +10,12 @@ IBV.add({
     ["Paper 3", "2 h 30 · three essays on the HL regional option (15 marks each)", "35%"],
     ["Internal assessment", "Historical investigation, max 2,200 words (25 marks)", "20%"]
   ],
-  note: "Paper 2 topics and Paper 3 sections are chosen by each school. Check with your teacher which case studies and states you need.",
+  note: "Only one Paper 2 topic is covered here. Prepare a second world history topic and check your Paper 3 options. Check with your teacher which case studies and states you need.",
   generalTips: [
     "Essays: answer the exact command term (\"to what extent\", \"compare and contrast\", \"evaluate\") and state a clear argument in your introduction.",
     "Support every point with specific evidence — names, dates, statistics.",
     "Top-band essays use historiography where relevant, but historians' views must support your argument, not replace it.",
-    "Paper 1: allocate time by marks — roughly 1 minute per mark plus reading time."
+    "Paper 1 practice plan (60 minutes, 24 marks): allow 8 minutes for both parts of Q1, 10 for Q2, 14 for Q3 and 25 for Q4. Keep 3 minutes to check. Adjust after a timed attempt."
   ],
   units: [
     {
@@ -134,12 +134,12 @@ IBV.add({
             "",
             "In China, resistance to Japan helped the Communists expand rural networks. Nationalist inflation and military losses weakened their position after 1945. Communist victory in 1949 depended on the ability to turn rural support into supplies, recruits and battlefield success.",
             "",
-            "AI-assisted revision notes.",
+
             "",
             "[Watch on YouTube - How did Hitler rise to power?](https://www.youtube.com/watch?v=jFICRFKtAc4)"
           ],
           terms: [["Presidential government","Reliance on presidential authority and emergency decrees when parliamentary majorities proved elusive."],["Legitimacy","Acceptance of a government’s right to rule."]],
-          questions: [{ q: "How far did economic crisis explain Hitler’s appointment?", a: "It helps explain mass support, but the November decline and the absence of a Nazi majority leave a gap. Hindenburg’s decision explains how Hitler obtained office despite those limits." }],
+          questions: [{ q: "How far did economic crisis explain Hitler’s appointment as chancellor in January 1933?", a: "It helps explain mass support, but the November decline and the absence of a Nazi majority leave a gap. Hindenburg’s decision explains how Hitler obtained office despite those limits." }],
           tips: ["Distinguish winning votes, entering government and establishing a dictatorship."]
         },
         {
@@ -153,12 +153,12 @@ IBV.add({
             "",
             "In China, land reform redistributed property and disrupted local power structures. Campaigns against perceived opponents encouraged public denunciation. The Anti-Rightist Campaign of 1957 showed the risks of criticism even after the party had invited debate.",
             "",
-            "AI-assisted revision notes.",
+
             "",
             "[Watch on YouTube - Consolidation of Nazi power](https://www.youtube.com/watch?v=HlQgggKq7rE)"
           ],
           terms: [["Gleichschaltung","Coordination of institutions under Nazi control."],["Coercion","Use of force or threats to influence behaviour."]],
-          questions: [{ q: "Were legal measures more important than force in Germany?", a: "The Enabling Act gave repression a durable institutional basis. Arrests and intimidation had already restricted opposition to the Act itself. Their interaction explains how quickly power was consolidated." }],
+          questions: [{ q: "Were legal measures more important than force in Hitler’s consolidation of power in Germany in 1933–34?", a: "The Enabling Act gave repression a durable institutional basis. Arrests and intimidation had already restricted opposition to the Act itself. Their interaction explains how quickly power was consolidated." }],
           tips: ["For each measure, identify the group that lost power and the institution that gained it."]
         },
         {
@@ -172,12 +172,12 @@ IBV.add({
             "",
             "In Germany, public works, rearmament and conscription helped reduce recorded unemployment. Rearmament also absorbed resources that could have supplied consumer goods. A fall in unemployment alone tells us little about living standards or freedom at work.",
             "",
-            "AI-assisted revision notes.",
+
             "",
             "[Watch on YouTube - Mao’s Great Famine](https://www.youtube.com/watch?v=6eurHPpkgfA)"
           ],
           terms: [["Procurement","Collection or purchase of agricultural produce by the state."],["Autarky","A policy aimed at economic self-sufficiency."]],
-          questions: [{ q: "Why could grain reports mislead central planners?", a: "Officials had incentives to report success. If procurement targets assumed inflated harvests, the state could remove grain needed for subsistence. Compare reported yields with local consumption and mortality evidence." }],
+          questions: [{ q: "During Mao’s Great Leap Forward, how could local grain reports mislead central planners and affect food supplies?", a: "Officials had incentives to report success. If procurement targets assumed inflated harvests, the state could remove grain needed for subsistence. Compare reported yields with local consumption and mortality evidence." }],
           tips: ["Specify the policy aim, the period and whose experience your evidence captures."]
         },
         {
@@ -191,12 +191,12 @@ IBV.add({
             "",
             "A useful contrast is the pace of consolidation. Mussolini’s decisive turn towards open dictatorship came in 1925–26 after the Matteotti crisis. Hitler eliminated legal party competition within months of taking office.",
             "",
-            "AI-assisted revision notes.",
+
             "",
             "[Watch on YouTube - Mussolini’s March on Rome](https://www.youtube.com/watch?v=oKZcHWCzscI)"
           ],
           terms: [["Elite accommodation","Established power holders accepting or assisting a challenger."],["Squadristi","Italian Fascist squads that used violence against political opponents."]],
-          questions: [{ q: "How would you challenge the claim that both leaders seized office by force alone?", a: "Explain how intimidation shaped the choices available to each head of state. Then use the formal appointments to show that cooperation from existing institutions remained decisive." }],
+          questions: [{ q: "How would you challenge the claim that Mussolini in 1922 and Hitler in 1933 both gained office by force alone?", a: "Explain how intimidation shaped the choices available to each head of state. Then use the formal appointments to show that cooperation from existing institutions remained decisive." }],
           tips: ["Keep each paragraph focused on one factor. End by judging why its importance differed between the cases."]
         }
       ]
@@ -217,7 +217,7 @@ IBV.add({
             "",
             "In Burma, three wars (1824–26, 1852 and 1885) led to territorial annexation in stages. The removal of King Thibaw in 1885 ended the monarchy. Burma was governed as part of British India by 1886, though armed resistance continued.",
             "",
-            "AI-assisted revision notes.",
+
             "",
             "[Watch on YouTube - The East India Company to 1857](https://www.youtube.com/watch?v=kUWEYLVooxU)"
           ],

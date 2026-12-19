@@ -249,6 +249,13 @@
       function drawOverview() {
         var a = d.assessment || [];
         panel.innerHTML =
+          '<label for="jump-topic">Choose a topic</label>' +
+          '<select id="jump-topic" class="btn" style="width:100%;margin:6px 0 24px;padding:12px">' +
+            '<option value="">Select revision notes…</option>' +
+            flat.filter(function (x) { return hasContent(x.topic); }).map(function (x) {
+              var t = x.topic;
+              return '<option value="' + encodeURIComponent(t.id) + '">' + esc((t.num ? t.num + " " : "") + t.title + (t.hl ? " (HL)" : "")) + '</option>';
+            }).join("") + '</select>' +
           '<h2>Course overview</h2>' +
           (d.intro ? '<div class="prose">' + md(d.intro) + '</div>' : '') +
           (a.length ? '<h3 style="margin-top:20px">Assessment</h3><div class="overview"><table><thead><tr><th>Component</th><th>What it is</th><th>Weight</th></tr></thead><tbody>' +
@@ -258,6 +265,7 @@
           (d.generalTips && d.generalTips.length ? '<h3 style="margin-top:20px">General exam tips</h3><ul class="prose tips">' +
             d.generalTips.map(function (t) { return "<li>" + inline(t) + "</li>"; }).join("") + '</ul>' : '') +
           '<p class="muted" style="margin-top:24px;font-size:.9rem">Pick a topic from the list to start revising.</p>';
+        $("#jump-topic").onchange = function () { if (this.value) location.hash = this.value; };
         renderMath(panel);
       }
 
